@@ -43,6 +43,8 @@ Respecter les préconditions de suivi applicables après intégration du commit 
 
 ### Contrôles et PR
 
+Avant les contrôles finaux et avant tout push ou ouverture de PR, actualiser par fetch la référence distante de la branche cible d’intégration et relever son SHA ainsi que le HEAD de la branche de demande. Vérifier que le SHA de la cible est un ancêtre du HEAD de la demande. Si la cible a avancé, si la comparaison ou le fetch échoue, suspendre le push et la PR et signaler le blocage. Intégrer les changements de la cible uniquement selon les autorisations et conventions du projet, sans rebase d’une branche occupée ni force-push ; résoudre les conflits sans perdre de travail. Après toute intégration, réexaminer le diff et les commits, puis refaire les contrôles requis sur le nouveau HEAD. Revérifier la cible immédiatement avant le push et l’ouverture de la PR ; si elle a encore avancé, reprendre cette vérification.
+
 Pour les seules traces documentaires nécessaires et autorisées, appliquer le skill `ai-development-engineering-commit` avant les tests sur le HEAD final.
 
 Lire `TEST.md` à la racine du worktree de la demande. Indiquer à l’humain le chemin absolu, le SHA final, les commandes, prérequis et résultats attendus ; lui demander d’exécuter la suite complète et consigner son résultat et ce SHA dans une preuve locale hors HEAD testé ou dans la PR. Si `TEST.md` manque ou le résultat est absent ou échoué, bloquer la livraison. Si un nouveau commit est nécessaire après les tests, refaire les contrôles requis sur le nouveau HEAD ; ne pas modifier le HEAD testé pour consigner leur résultat.
