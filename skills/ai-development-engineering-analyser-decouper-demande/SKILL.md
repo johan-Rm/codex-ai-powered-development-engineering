@@ -11,7 +11,7 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Prêter une attention particulière à la **qualité des réponses** et aux règles encadrant les **exécutions lourdes**, notamment les tests.
+Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
 
 ## Entrée
 
@@ -34,6 +34,8 @@ Respecter les autorisations Git du projet : une invocation peut autoriser les co
 Analyser le besoin, les impacts et les conventions applicables avant de découper. Comparer les options utiles et faire confirmer les décisions de besoin encore ouvertes, sans redemander celles déjà explicites. La sortie couvre toutes les cartes de la demande.
 
 Créer ou reprendre dès cette étape le worktree unique de la demande et sa branche `demands/<identifiant>-<sujet>` depuis `develop` local vérifié ; si le worktree ou la branche existe déjà, vérifier son identité et reprendre la même demande sans la recréer ni la déplacer. Vérifier leur disponibilité et préserver tout travail existant. La création du worktree et de sa branche est autorisée par cette étape. Préparer les cartes dans ce worktree, en respectant les conventions du projet.
+
+Dans VS Code, rattacher la conversation courante au worktree identifié avant de matérialiser la demande ou de préparer les cartes. Si elle y est déjà rattachée, poursuivre. Sinon, utiliser le mécanisme de changement d’espace disponible et respecter sa confirmation et ses autorisations ; reprendre la même conversation après le changement. Vérifier alors le chemin, la branche et l’état du worktree. Ne pas créer un second worktree pour effectuer ce rattachement. Si le changement est refusé ou indisponible, arrêter et signaler le blocage.
 
 Appliquer le skill `ai-development-engineering-materialiser-demande` pour créer le document de demande depuis le brouillon confirmé, puis `ai-development-engineering-preparer-cartes` pour préparer les cartes, leur matrice et leurs dépendances. Les couches identifient les responsabilités techniques, sans affectation à des worktrees de couche.
 

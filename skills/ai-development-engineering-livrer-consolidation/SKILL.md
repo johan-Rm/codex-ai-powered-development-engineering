@@ -11,7 +11,7 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Prêter une attention particulière à la **qualité des réponses** et aux règles encadrant les **exécutions lourdes**, notamment les tests.
+Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
 
 ## Entrée
 

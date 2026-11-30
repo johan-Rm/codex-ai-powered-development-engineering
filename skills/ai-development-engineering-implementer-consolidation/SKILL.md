@@ -11,7 +11,7 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Prêter une attention particulière à la **qualité des réponses** et aux règles encadrant les **exécutions lourdes**, notamment les tests.
+Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
 
 ## Entrée
 
@@ -23,7 +23,7 @@ Si le worktree de la demande est occupé par une autre mission, préserver son t
 
 ## Contexte et conventions du projet
 
-Lire les instructions du projet, la demande et ses cartes. Dans l’architecture du projet, les README présents à la racine et dans les sous-dossiers, notamment sous `webapp/base/**/*`, définissent les **rôles, responsabilités et conventions techniques** de leurs périmètres. Lire ceux qui existent de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers.
+Lire les instructions du projet, la demande et ses cartes. Lire les README existants de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers ; appliquer leurs rôles, responsabilités et conventions techniques à leurs périmètres respectifs.
 
 Les instructions explicites de l’utilisateur priment. Résoudre les chemins, couches, branches et commandes depuis le projet ; annoncer le worktree absolu de la demande.
 

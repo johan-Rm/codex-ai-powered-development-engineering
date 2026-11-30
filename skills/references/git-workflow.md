@@ -6,6 +6,7 @@ Cette documentation rassemble les informations de `docs/git-workflow/` du projet
 
 - `develop` rassemble les contributions intégrées ; `master` représente la production ; `main` est historique.
 - Chaque demande utilise dès l’analyse un worktree dédié et une branche `demands/<identifiant>-<sujet>` issue de `develop` local vérifié. Les tâches restent typées par couche technique, sans worktree de couche associé.
+- Dans VS Code, rattacher la conversation au worktree de la demande avant sa matérialisation et la préparation des cartes, selon les confirmations et autorisations du mécanisme disponible ; si le rattachement échoue, arrêter.
 - Les tâches sont réalisées et commitées sur cette branche selon leurs dépendances ; en consolidation, chaque changement est soumis au verdict humain avant son commit ; en développement, la vérification humaine intervient après les commits de tâches. Le worktree et sa branche sont réutilisés pour une reprise de la même demande ; un arbre propre ne prouve pas sa disponibilité.
 - Les guides du projet source peuvent encore décrire l’ancien modèle : vérifier leur état et signaler les divergences jusqu’à leur alignement.
 

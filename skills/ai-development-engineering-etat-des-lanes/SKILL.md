@@ -5,8 +5,8 @@ description: "Lire l’état des branches et worktrees AIDE sans choisir ni dém
 
 # ai-development-engineering-etat-des-lanes
 
-Avant toute autre lecture liée à la mission, lire le chapitre « Règles de rédaction des réponses et des documents » du `AGENTS.md` applicable.
-Appliquer les règles de tests lourds du chapitre « Contrôles qualité et conditions de clôture du travail » d’AGENTS.md.
+Lire les instructions applicables dans les fichiers `AGENTS.md`.
+Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
 
 ## Conventions du projet
 

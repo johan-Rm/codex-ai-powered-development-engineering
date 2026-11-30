@@ -5,8 +5,8 @@ description: Mettre en place ou auditer une organisation AIDE par couches, branc
 
 # Configurer les worktrees AIDE
 
-Avant toute autre lecture liée à la mission, lire le chapitre « Règles de rédaction des réponses et des documents » du `AGENTS.md` applicable.
-Appliquer les règles de tests lourds du chapitre « Contrôles qualité et conditions de clôture du travail » d’AGENTS.md.
+Lire les instructions applicables dans les fichiers `AGENTS.md`.
+Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
 
 ## Entrée et portée
 
