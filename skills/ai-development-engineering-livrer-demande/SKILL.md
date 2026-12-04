@@ -43,6 +43,8 @@ Respecter les préconditions de suivi applicables après intégration du commit 
 
 ### Contrôles et PR
 
+Examiner chaque commit et le diff complet entre la cible vérifiée et le HEAD final selon la référence commune [workflow Git](../references/git-workflow.md).
+
 Avant les contrôles finaux et avant tout push ou ouverture de PR, actualiser par fetch la référence distante de la branche cible d’intégration et relever son SHA ainsi que le HEAD de la branche de demande. Vérifier que le SHA de la cible est un ancêtre du HEAD de la demande. Si la cible a avancé, si la comparaison ou le fetch échoue, suspendre le push et la PR et signaler le blocage. Intégrer les changements de la cible uniquement selon les autorisations et conventions du projet, sans rebase d’une branche occupée ni force-push ; résoudre les conflits sans perdre de travail. Après toute intégration, réexaminer le diff et les commits, puis refaire les contrôles requis sur le nouveau HEAD. Revérifier la cible immédiatement avant le push et l’ouverture de la PR ; si elle a encore avancé, reprendre cette vérification.
 
 Pour les seules traces documentaires nécessaires et autorisées, appliquer le skill `ai-development-engineering-commit` avant les tests sur le HEAD final.

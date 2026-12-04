@@ -5,7 +5,7 @@ description: Préparer la documentation d’une demande AIDE et la soumettre à 
 
 # Documenter le projet
 
-Lire `/home/johan/.codex/skills/references/documentation.md`, les conventions applicables et les décisions humaines. Identifier les sources et destinations documentaires concernées, sans dupliquer une référence existante.
+Lire [documentation](../references/documentation.md), les conventions applicables et les décisions humaines. Identifier les sources et destinations documentaires concernées, sans dupliquer une référence existante.
 
 Pendant l’implémentation, modifier la documentation dans sa destination prévue, dans le worktree de la demande, et inclure les changements dans le commit de la tâche. Préserver la structure des README et les traces historiques ; adapter les liens nécessaires. Signaler toute destination indéterminée ou décision manquante.
 

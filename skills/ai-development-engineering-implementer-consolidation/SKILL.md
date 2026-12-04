@@ -47,6 +47,8 @@ Lire la demande et les cartes préparées dans le worktree unique de la demande.
 
 Lire toutes les cartes confiées et déterminer l’ordre des dépendances réelles. Distinguer dépendances de réalisation et contrôles d’ensemble ; corriger les prérequis trop larges dans les cartes et la matrice.
 
+Pour chaque tâche, examiner les fichiers modifiés, identifier les conventions applicables et les contrôles associés, puis présenter les constats et leurs limites à l’humain.
+
 Pour chaque tâche, réaliser les changements, exécuter les contrôles réalisables, présenter le diff, le comportement, les contrôles et leurs limites, puis attendre une validation humaine explicite avant de créer le commit local. Vérifier que le contenu à committer correspond au contenu validé ; toute modification pertinente impose une nouvelle validation.
 
 Une tâche correspond à un commit initial ; ne pas regrouper plusieurs tâches dans le même commit. Inclure la demande et les cartes préparées à l’analyse dans le premier commit de tâche, en identifiant précisément ces changements documentaires. Avant chaque commit de tâche ou correctif, suspendre l’implémentation, y compris des tâches indépendantes, jusqu’au verdict explicite de l’humain.

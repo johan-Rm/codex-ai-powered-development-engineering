@@ -5,7 +5,7 @@ description: Fusionner une PR AIDE autorisée après vérification des contrôle
 
 # Fusionner une pull request
 
-Respecter les instructions du projet, les autorisations déjà données et les limites explicites de l’utilisateur. Une demande limitée à la PR ne permet pas de fusionner. Ce skill n’autorise aucune action supplémentaire. Consulter la référence commune `/home/johan/.codex/skills/references/git-workflow.md`.
+Respecter les instructions du projet, les autorisations déjà données et les limites explicites de l’utilisateur. Une demande limitée à la PR ne permet pas de fusionner. Ce skill n’autorise aucune action supplémentaire. Consulter la référence commune [workflow Git](../references/git-workflow.md).
 
 Vérifier la PR réelle, sa branche source, sa cible, son HEAD exact, les verdicts, les contrôles, revues et protections requis. Un résultat inconnu ou échoué bloque la fusion. Vérifier que la méthode autorisée est disponible ; ne pas modifier les protections ni les contourner avec un droit administrateur.
 

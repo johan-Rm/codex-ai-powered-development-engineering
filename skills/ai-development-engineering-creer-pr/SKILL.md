@@ -5,7 +5,7 @@ description: Préparer et créer une pull request autorisée à partir d’une c
 
 # Créer une pull request
 
-Lire d’abord les règles de rédaction et de contrôles du `AGENTS.md` applicable, puis la référence commune `/home/johan/.codex/skills/references/git-workflow.md`. Ne créer ou modifier une PR et ne pousser une branche que dans leur périmètre autorisé ; l’invocation de ce skill ne permet pas de fusionner.
+Lire d’abord les règles de rédaction et de contrôles du `AGENTS.md` applicable, puis la référence commune [workflow Git](../references/git-workflow.md). Ne créer ou modifier une PR et ne pousser une branche que dans leur périmètre autorisé ; l’invocation de ce skill ne permet pas de fusionner.
 
 Identifier le dépôt distant, la branche source, la cible d’intégration et le HEAD ; vérifier l’authentification et les conventions du projet. Examiner les commits et le diff complet de la contribution par rapport à la cible vérifiée, ainsi que les preuves et contrôles requis. Un contrôle requis inconnu ou échoué bloque l’ouverture ; signaler son état et poursuivre les préparatifs indépendants.
 
