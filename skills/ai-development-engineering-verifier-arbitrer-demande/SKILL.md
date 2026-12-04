@@ -39,6 +39,8 @@ Attendre un verdict libre dans le chat, sans formulaire interactif : l’humain 
 
 Après verdict explicite, appliquer le skill `ai-development-engineering-tracer-verdict` pour le rattacher aux cartes et commits examinés et créer les seules traces documentaires autorisées.
 
+Pour une demande acceptée, terminer le commit du verdict avant les tests humains finaux de livraison. Si ces tests sont réalisés dès la vérification, identifier d’abord le HEAD final et la cible d’intégration vérifiée selon le skill de livraison correspondant, puis conserver et transmettre la [preuve réutilisable](../references/tests-lourds.md#réutiliser-les-preuves-en-livraison). Ne pas committer le résultat après les tests. Les vérifications dont l’humain a besoin pour rendre son verdict restent possibles avant celui-ci.
+
 Une correction retourne à l’implémentation, puis à une nouvelle vérification ; un changement de besoin retourne à l’analyse. Ne pas coder durant la vérification. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
 
 ## Sortie et preuve

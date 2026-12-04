@@ -43,15 +43,17 @@ Respecter les préconditions de suivi applicables après intégration du commit 
 
 ### Contrôles et PR
 
+Fournir systématiquement à l’humain le titre exact et la description complète de la PR, conformes au [workflow Git](../references/git-workflow.md) et au modèle du dépôt. Si la PR est ouverte ou reprise, fournir le texte vérifié sur le distant et son URL. Si l’ouverture est bloquée, fournir le texte préparé, indiquer ce qui reste à vérifier et ne pas inventer d’URL. Distinguer ces éléments du message de squash.
+
 Examiner chaque commit et le diff complet entre la cible vérifiée et le HEAD final selon la référence commune [workflow Git](../references/git-workflow.md).
 
 Avant les contrôles finaux et avant tout push ou ouverture de PR, actualiser par fetch la référence distante de la branche cible d’intégration et relever son SHA ainsi que le HEAD de la branche de demande. Vérifier que le SHA de la cible est un ancêtre du HEAD de la demande. Si la cible a avancé, si la comparaison ou le fetch échoue, suspendre le push et la PR et signaler le blocage. Intégrer les changements de la cible uniquement selon les autorisations et conventions du projet, sans rebase d’une branche occupée ni force-push ; résoudre les conflits sans perdre de travail. Après toute intégration, réexaminer le diff et les commits, puis refaire les contrôles requis sur le nouveau HEAD. Revérifier la cible immédiatement avant le push et l’ouverture de la PR ; si elle a encore avancé, reprendre cette vérification.
 
 Pour les seules traces documentaires nécessaires et autorisées, appliquer le skill `ai-development-engineering-commit` avant les tests sur le HEAD final.
 
-Lire `TEST.md` à la racine du worktree de la demande. Indiquer à l’humain le chemin absolu, le SHA final, les commandes, prérequis et résultats attendus ; lui demander d’exécuter la suite complète et consigner son résultat et ce SHA dans une preuve locale hors HEAD testé ou dans la PR. Si `TEST.md` manque ou le résultat est absent ou échoué, bloquer la livraison. Si un nouveau commit est nécessaire après les tests, refaire les contrôles requis sur le nouveau HEAD ; ne pas modifier le HEAD testé pour consigner leur résultat.
+Lire `TEST.md` à la racine du worktree de la demande et identifier les contrôles requis avant la PR. Si ce fichier manque, signaler le blocage. Avant de solliciter l’humain, retrouver et examiner les résultats déjà transmis pendant la vérification selon les [règles de réutilisation](../references/tests-lourds.md#réutiliser-les-preuves-en-livraison). Ne demander ni renvoi ni réexécution d’un contrôle déjà couvert.
 
-L’humain exécute les tests CI/CD préalables à l’ouverture de la PR sur le HEAD final à livrer. L’agent indique les commandes, le répertoire, les prérequis et les résultats attendus, puis vérifie les résultats transmis. Une preuve existante reste valable pour le même HEAD, les mêmes commandes et le même environnement.
+Pour les seuls contrôles requis non couverts, préciser à l’humain le répertoire absolu, le SHA final, les commandes, les prérequis et les résultats attendus. L’humain exécute les tests préalables à l’ouverture de la PR ; l’agent vérifie les résultats transmis. Un contrôle requis sans preuve valable ou en échec bloque la livraison. Conserver les preuves en dehors du HEAD testé ou dans la PR, sans commit destiné à enregistrer les résultats.
 
 Aucun contrôle inconnu ou échoué ne vaut réussite. Ne pas affaiblir une règle, un seuil ou une exception pour livrer ; une correction fonctionnelle retourne à la validation humaine.
 
@@ -61,9 +63,9 @@ Une fois les contrôles requis réussis sur le HEAD final, appliquer le skill `a
 
 ### Intégration et suivi
 
-L’humain vérifie les résultats des contrôles CI/CD de la PR et déclenche les éventuels contrôles manuels requis. Une fois les contrôles et protections satisfaits, il effectue lui-même le **Squash and merge** vers `develop` avec le message de commit préparé pour la livraison. L’agent vérifie que la PR couvre une seule demande et transmet le message final avec le lien de la PR. L’agent attend la fusion humaine avant de reprendre le suivi. Une instruction limitée à la PR arrête la livraison à son ouverture.
+L’humain vérifie les résultats des contrôles CI/CD de la PR et déclenche les éventuels contrôles manuels requis. Une fois les contrôles et protections satisfaits, il effectue lui-même le **Squash and merge** vers `develop` avec le message de commit préparé pour la livraison. L’agent vérifie que la PR couvre une seule demande et transmet le message final avec le lien de la PR. L’agent indique que la livraison attend la confirmation explicite de l’humain que cette PR a été fusionnée. Une instruction limitée à la PR arrête la livraison à son ouverture.
 
-Après intégration distante vérifiée, appliquer le skill `ai-development-engineering-suivre-integration` pour le suivi local autorisé et la traçabilité de la livraison.
+Ne pas lancer le suivi local post-fusion ni mettre à jour l’état local de livraison avant cette confirmation. Une fois la fusion confirmée par l’humain, la vérifier côté distant, puis appliquer le skill `ai-development-engineering-suivre-integration` pour le suivi local autorisé et sa traçabilité.
 
 ## Sortie et preuve
 
