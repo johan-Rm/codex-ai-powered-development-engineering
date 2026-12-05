@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-preparer-cartes
 description: Préparer les cartes et dépendances d’une demande AIDE analysée, selon les couches et conventions du projet.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "decoupage"
 ---
 
 # Préparer les cartes d’une demande

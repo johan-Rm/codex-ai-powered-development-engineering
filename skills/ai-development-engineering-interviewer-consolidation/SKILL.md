@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-interviewer-consolidation
 description: "Clarifier un constat de consolidation et documenter une proposition de convention technique à examiner."
+metadata:
+  version: "1.0.0"
+  category: "loop-consolidation"
+  language: "fr"
+  tags: "cadrage"
 ---
 
 # Consolidation · 01 Interview

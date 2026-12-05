@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-analyser-decouper-demande
 description: "Analyser une demande de développement, ses impacts et dépendances, puis préparer toutes ses cartes et missions."
+metadata:
+  version: "1.0.0"
+  category: "loop-dev"
+  language: "fr"
+  tags: "analyse, decoupage"
 ---
 
 # Développement · 02 Analyse / découpage

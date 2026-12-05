@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-appliquer-commits-valides
 description: Appliquer et tracer les commits validés d’une demande AIDE sur sa branche de reconstitution.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, integration"
 ---
 
 # Appliquer les commits validés

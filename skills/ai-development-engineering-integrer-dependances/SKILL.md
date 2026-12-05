@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-integrer-dependances
 description: Vérifier les commits nécessaires à une dépendance AIDE sur la branche de demande.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, integration"
 ---
 
 # Intégrer les commits d’une dépendance

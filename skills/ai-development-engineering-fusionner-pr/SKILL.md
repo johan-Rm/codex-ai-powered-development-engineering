@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-fusionner-pr
 description: Fusionner une PR AIDE autorisée après vérification des contrôles et protections.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, livraison, integration"
 ---
 
 # Fusionner une pull request

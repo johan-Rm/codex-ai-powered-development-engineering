@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-commit
 description: Préparer et créer un commit Git autorisé en respectant la traçabilité AIDE et les conventions du projet.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git"
 ---
 
 # Créer un commit AIDE

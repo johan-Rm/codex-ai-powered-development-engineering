@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-analyser-decouper-consolidation
 description: "Analyser une convention dans toute la base, confirmer les décisions nécessaires et préparer toutes les cartes de consolidation."
+metadata:
+  version: "1.0.0"
+  category: "loop-consolidation"
+  language: "fr"
+  tags: "analyse, decoupage"
 ---
 
 # Consolidation · 02 Analyse / découpage

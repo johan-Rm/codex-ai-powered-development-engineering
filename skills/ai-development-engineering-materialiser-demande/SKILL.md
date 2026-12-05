@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-materialiser-demande
 description: Matérialiser le brouillon confirmé d’une demande AIDE dans son worktree dédié.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "documentation, worktrees"
 ---
 
 # Matérialiser une demande

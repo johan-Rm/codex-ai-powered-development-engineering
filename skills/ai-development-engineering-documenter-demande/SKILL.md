@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-documenter-demande
 description: Documenter un cadrage AIDE confirmé en préservant l’identité et les décisions de la demande.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "cadrage, documentation"
 ---
 
 # Documenter une demande cadrée

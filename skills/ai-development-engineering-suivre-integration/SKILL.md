@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-suivre-integration
 description: Vérifier une intégration AIDE et suivre l’état local autorisé après fusion.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, integration"
 ---
 
 # Suivre une intégration

@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-configurer-worktrees
 description: Mettre en place ou auditer une organisation AIDE par couches, branches et worktrees dans un projet, avec consignes des agents et isolation des environnements adaptées à sa technologie.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, worktrees"
 ---
 
 # Configurer les worktrees AIDE

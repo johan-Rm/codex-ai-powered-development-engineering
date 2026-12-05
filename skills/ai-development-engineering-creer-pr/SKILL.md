@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-creer-pr
 description: Préparer et créer une pull request autorisée à partir d’une contribution vérifiée, sans la fusionner.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, livraison"
 ---
 
 # Créer une pull request

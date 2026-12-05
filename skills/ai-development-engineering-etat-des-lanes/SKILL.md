@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-etat-des-lanes
 description: "Lire l’état des branches et worktrees AIDE sans choisir ni démarrer de tâche."
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "git, worktrees"
 ---
 
 # ai-development-engineering-etat-des-lanes

@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-tracer-verdict
 description: Tracer un verdict humain explicite sur les cartes et commits AIDE examinés.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "revue"
 ---
 
 # Tracer un verdict humain

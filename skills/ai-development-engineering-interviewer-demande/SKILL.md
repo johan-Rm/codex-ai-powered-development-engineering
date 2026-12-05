@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-interviewer-demande
 description: "Clarifier une demande de développement avec l’humain et documenter le besoin avant son découpage."
+metadata:
+  version: "1.0.0"
+  category: "loop-dev"
+  language: "fr"
+  tags: "cadrage"
 ---
 
 # Développement · 01 Interview
