@@ -6,8 +6,6 @@ description: Mettre en place ou auditer une organisation AIDE par couches, branc
 # Configurer les worktrees AIDE
 
 Lire les instructions applicables dans les fichiers `AGENTS.md`.
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
-
 ## Entrée et portée
 
 - `$ai-development-engineering-configurer-worktrees /chemin/projet` : analyser puis mettre en place l’organisation.

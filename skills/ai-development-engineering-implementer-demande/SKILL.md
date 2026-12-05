@@ -11,8 +11,6 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
-
 **Ne jamais écrire ni modifier de code dans Codebase Integrity pendant l’implémentation d’une demande de développement.** Toute évolution de ce cadre relève d’une demande de consolidation.
 
 ## Entrée
@@ -61,7 +59,7 @@ Réaliser le périmètre confié avec ses tests et sa documentation. Ne pas modi
 
 Lorsque la tâche affecte `docs/`, appliquer le skill `ai-development-engineering-documenter-projet` et soumettre les modifications documentaires à la vérification humaine avec la tâche.
 
-Faire réaliser les contrôles proportionnés selon la règle commune ; consigner les commandes, observations et limites dans la carte. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
+Exécuter uniquement les contrôles ciblés utiles au changement, par exemple les tests du module modifié ou un contrôle de types. Ne pas lancer la suite complète ni répéter un contrôle réussi si rien de pertinent n’a changé. Consigner dans la carte les commandes, résultats et contrôles restant à effectuer. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
 
 Une tâche terminée devient « implémentée et commitée, à vérifier » ; relever le SHA réel et les preuves. Ne jamais inscrire « validée » sur la seule base des tests.
 

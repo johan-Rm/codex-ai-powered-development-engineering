@@ -6,8 +6,6 @@ description: "Lire l’état des branches et worktrees AIDE sans choisir ni dém
 # ai-development-engineering-etat-des-lanes
 
 Lire les instructions applicables dans les fichiers `AGENTS.md`.
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
-
 ## Conventions du projet
 
 Lire les instructions du projet, la demande ou carte fournie et les README applicables.

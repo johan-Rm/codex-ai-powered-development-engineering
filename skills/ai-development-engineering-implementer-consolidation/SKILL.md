@@ -11,8 +11,6 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
-
 ## Entrée
 
 Fournir le **numéro de demande `DEM-*`**. Vérifier que la demande existe, que son type est **consolidation** et qu’elle est analysée et découpée, avec ses décisions de règle confirmées, cartes et worktree unique de demande. Si le type ne correspond pas ou ne peut pas être établi, arrêter et signaler le problème.
@@ -63,7 +61,7 @@ Documenter les règles au README responsable et tester les contrôles sur cas co
 
 Lorsque la tâche affecte `docs/`, appliquer le skill `ai-development-engineering-documenter-projet` et soumettre les modifications documentaires à la vérification humaine avec la tâche.
 
-Faire réaliser les contrôles proportionnés selon la règle commune ; consigner les commandes, observations et limites dans la carte. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
+Exécuter uniquement les contrôles ciblés utiles au changement, par exemple les tests du module modifié ou un contrôle de types. Ne pas lancer la suite complète ni répéter un contrôle réussi si rien de pertinent n’a changé. Consigner dans la carte les commandes, résultats et contrôles restant à effectuer. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
 
 Une tâche prête à vérifier reste non commitée. Présenter précisément le diff et les preuves, puis demander un verdict explicite dans le chat. Le silence et les tests ne valent pas validation. Après validation, vérifier le contenu puis créer le commit autorisé et relever son SHA réel. La validation porte sur le contenu présenté, pas sur le reste de la demande.
 

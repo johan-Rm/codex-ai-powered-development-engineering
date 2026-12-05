@@ -7,7 +7,7 @@ description: Préparer et créer une pull request autorisée à partir d’une c
 
 Lire d’abord les règles de rédaction et de contrôles du `AGENTS.md` applicable, puis la référence commune [workflow Git](../references/git-workflow.md). Ne créer ou modifier une PR et ne pousser une branche que dans leur périmètre autorisé ; l’invocation de ce skill ne permet pas de fusionner.
 
-Identifier le dépôt distant, la branche source, la cible d’intégration et le HEAD ; vérifier l’authentification et les conventions du projet. Examiner les commits et le diff complet de la contribution par rapport à la cible vérifiée, ainsi que les preuves et contrôles requis. Un contrôle requis inconnu ou échoué bloque l’ouverture ; signaler son état et poursuivre les préparatifs indépendants.
+Identifier le dépôt distant, la branche source, la cible d’intégration et le HEAD ; vérifier l’authentification et les conventions du projet. Examiner les commits et le diff complet de la contribution par rapport à la cible vérifiée, ainsi que les preuves et contrôles requis. Un contrôle requis avant l’ouverture de la PR, inconnu ou échoué, bloque son ouverture ; signaler son état et poursuivre les préparatifs indépendants.
 
 Vérifier si une PR existe déjà pour la même source et la même cible ; la reprendre selon les autorisations plutôt que la dupliquer. Si un push est nécessaire et autorisé, pousser sans forcer, puis vérifier la branche distante et le HEAD publié.
 

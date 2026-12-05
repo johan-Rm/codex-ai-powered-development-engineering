@@ -42,13 +42,13 @@ Avant d’imposer une protection de métadonnées, vérifier son application aux
 
 La contribution de développement ne modifie pas Codebase Integrity. Une consolidation relie ses corrections aux conventions et aux contrôles ajoutés ou renforcés ; une consolidation sans correction de code est justifiée sans imposer un nouveau contrôle. Les suppressions et déplacements sont également examinés. Les demandes de types contradictoires ou mélangés et les références ambiguës sont refusées.
 
-La documentation source décrit des commandes de contrôle propres à son projet et un amorçage exceptionnel avec SHA approuvé. Leur chemin et leur disponibilité dépendent de la version du projet : consulter sa documentation et ses scripts plutôt que les supposer transposables. Les contrôles lourds relèvent des règles communes de lancement manuel.
+La documentation source décrit des commandes de contrôle propres à son projet et un amorçage exceptionnel avec SHA approuvé. Leur chemin et leur disponibilité dépendent de la version du projet : consulter sa documentation et ses scripts plutôt que les supposer transposables.
 
 ## Intégration et suivi
 
 Chaque demande de développement ou de consolidation ajoute un seul commit à `develop`. Préparer le message de squash avec le même format de titre que la PR, par exemple `feat(DEM-028): isoler les worktrees et environnements par demande`. Son corps précise le besoin et le résultat apporté, avec une référence à la demande qui conserve la provenance des commits de cartes.
 
-À la livraison, l’humain exécute les tests CI/CD préalables puis effectue le **Squash and merge** de la PR vers `develop`, avec le message préparé, après réussite des contrôles et satisfaction des protections. Si le squash est indisponible, signaler le blocage. Une demande limitée à la PR s’arrête à son ouverture. Une correction fonctionnelle nécessite une nouvelle validation.
+À la livraison, l’agent vérifie les contrôles CI/CD requis sur GitHub pour la version courante de la PR. L’humain effectue ensuite le **Squash and merge** de la PR vers `develop`, avec le message préparé, après réussite des contrôles et satisfaction des protections. Si le squash est indisponible, signaler le blocage. Une demande limitée à la PR s’arrête à son ouverture. Une correction fonctionnelle nécessite une nouvelle validation.
 
 Après fusion, vérifier le message et le SHA intégrés distants et rapprocher le HEAD contrôlé de la PR et son diff cumulé du commit intégré ; tracer ce lien avec les SHA des cartes. Signaler toute divergence du message : ce contrôle intervient après la fusion. Une équivalence de patch seule ne prouve pas l’intégration. Actualiser `develop` uniquement si son checkout est libre, propre et si l’opération est autorisée. Préserver les autres worktrees, les données et les `.env`.
 

@@ -11,8 +11,6 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
-
 ## Entrée
 
 Demande entièrement implémentée, cartes et commits identifiés, tests, documentation et preuves. L’humain peut explicitement limiter la vérification à certaines cartes.
@@ -33,13 +31,13 @@ Présenter la couverture de la demande complète, les comportements observables,
 
 Ne pas réécrire l’historique pour imposer rétroactivement un format.
 
+Avant le verdict, le vérificateur humain lance lui-même la suite complète prévue par le projet sur la version présentée. L’agent fournit les commandes et les prérequis, puis consigne le résultat et le SHA réellement testé.
+
 Attendre un verdict libre dans le chat, sans formulaire interactif : l’humain valide, ajuste, diffère ou rejette. Une validation globale couvre seulement les cartes présentées. **Ne déduire aucun verdict du silence, des tests ou de l’invocation.**
 
 ## Après le verdict
 
 Après verdict explicite, appliquer le skill `ai-development-engineering-tracer-verdict` pour le rattacher aux cartes et commits examinés et créer les seules traces documentaires autorisées.
-
-Pour une demande acceptée, terminer le commit du verdict avant les tests humains finaux de livraison. Si ces tests sont réalisés dès la vérification, identifier d’abord le HEAD final et la cible d’intégration vérifiée selon le skill de livraison correspondant, puis conserver et transmettre la [preuve réutilisable](../references/tests-lourds.md#réutiliser-les-preuves-en-livraison). Ne pas committer le résultat après les tests. Les vérifications dont l’humain a besoin pour rendre son verdict restent possibles avant celui-ci.
 
 Une correction retourne à l’implémentation, puis à une nouvelle vérification ; un changement de besoin retourne à l’analyse. Ne pas coder durant la vérification. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
 

@@ -11,7 +11,7 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-Appliquer les [règles AIDE relatives aux tests lourds](../references/tests-lourds.md).
+Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
 
 ## Entrée
 
