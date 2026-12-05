@@ -10,8 +10,28 @@ metadata:
 
 # Configurer les worktrees AIDE
 
+## 1. Objectif
+
+Mettre en place ou auditer une organisation AIDE par couches, branches et worktrees dans un projet, avec consignes des agents et isolation des environnements adaptées à sa technologie.
+
+## 2. Périmètre
+
+### Responsabilités
+
+Configurer les fichiers de gouvernance, profils et outils de worktree, exclusions et documentation de workflow nécessaires au projet ; créer uniquement le worktree de couche explicitement demandé.
+
+### Hors périmètre
+
+En audit, lecture seule. Aucun commit ni action distante sans demande correspondante.
+
+## 3. Prérequis
+
 Lire les instructions applicables dans les fichiers `AGENTS.md`.
-## Entrée et portée
+
+Sans dépôt Git avec au moins un commit, expliquer ce prérequis. Ne pas initialiser ni commiter
+implicitement un répertoire utilisateur. Continuer la proposition d’organisation en lecture seule.
+
+## 4. Entrées
 
 - `$ai-development-engineering-configurer-worktrees /chemin/projet` : analyser puis mettre en place l’organisation.
 - Ajouter `--audit` : lecture et rapport uniquement, sans écrire dans le projet ni modifier Git.
@@ -24,7 +44,17 @@ configuration locale décrite, pas un push, une PR, une fusion, un déploiement 
 `creer-socle` produit des fichiers vides ; ce skill les renseigne et met en place le fonctionnement.
 Les deux commandes restent indépendantes. Ne pas réinstaller un framework pour préparer AIDE.
 
-## 1. Examiner ce qui existe
+## 5. Références
+
+Pour les enseignements de l’installation d’origine et les écarts au carrousel AIOD, consulter
+[references/retour-experience.md](references/retour-experience.md). Il s’agit d’un exemple,
+pas d’une architecture à recopier.
+
+## 6. Principes et contraintes
+
+## 7. Workflow
+
+### Examiner l’existant
 
 Lire AGENTS.md, CLAUDE.md, les README et les conventions de workflow présents. Vérifier la racine
 Git, le répertoire Git commun, `git worktree list --porcelain`, les branches, les remotes et l’état
@@ -35,14 +65,7 @@ Examiner le découpage réel du code, les commandes de développement et de qual
 les ports, volumes, bases de données, caches et fichiers générés. Lire uniquement les variables
 utiles à l’analyse ; ne pas afficher les valeurs de secrets.
 
-Sans dépôt Git avec au moins un commit, expliquer ce prérequis. Ne pas initialiser ni commiter
-implicitement un répertoire utilisateur. Continuer la proposition d’organisation en lecture seule.
-
-Pour les enseignements de l’installation d’origine et les écarts au carrousel AIOD, consulter
-[references/retour-experience.md](references/retour-experience.md). Il s’agit d’un exemple,
-pas d’une architecture à recopier.
-
-## 2. Définir le découpage utile au projet
+### Définir le découpage
 
 Réutiliser les périmètres et conventions existants. Sinon proposer une table courte : couche,
 chemins possédés, branche, dossier de travail, préfixe de tâche et preuve attendue. Ne pas imposer
@@ -59,7 +82,7 @@ Chaque couche a un seul écrivain à la fois. Un arbre propre n’est pas une pr
 vérifier les tâches et affectations actives. Les dépendances entre couches reposent sur des commits
 identifiés, jamais sur la lecture des changements non commités d’un autre worktree.
 
-## 3. Installer la configuration locale
+### Installer la configuration locale
 
 Avant toute écriture, rejoindre le worktree qui possède l’outillage du projet selon ses conventions,
 confirmer sa branche et préserver le travail préexistant. Ne pas écrire le setup directement sur
@@ -112,7 +135,21 @@ volumes de développement si présents. Les caches et configurations générés 
 worktree et à la cible concernés. Ne pas installer de serveurs ou Docker pour une maquette ou
 une extension qui n’en ont pas besoin. La commande de création ne démarre pas les services.
 
-## 4. Vérifier et livrer
+### Documenter le fonctionnement
+
+Documenter : une tâche par commit, preuves et documentation avant livraison, contrôles avant PR,
+vérification du merge distant et réalignement des branches au repos. Distinguer l’historique et
+l’équivalence du contenu après rebase. Les branches sales ou utilisées restent intactes ; signaler
+les écarts locaux/distants sans force-push. Un worktree de preview n’est créé que pour une demande
+d’intégration transversale qui en a besoin ; il ne se déduit pas de la simple création des couches.
+
+## 8. Scripts et outils
+
+Utiliser `git worktree list --porcelain` pour inventorier les worktrees. Réutiliser l’outillage du projet ; Python 3 et Git suffisent pour un socle sans runtime.
+
+## 9. Gestion des exceptions
+
+## 10. Critères de validation
 
 Vérifier l’outillage nouveau dans un dépôt jetable : création depuis une base connue, relance sans
 perte de données, branche déjà sortie, appel depuis un worktree secondaire, dossier occupé et
@@ -124,11 +161,7 @@ Si l’isolation de deux piles fait partie de la demande, les lancer uniquement 
 local autorisé et observer leurs endpoints et écritures ; une allocation théorique de ports ne
 suffit pas à annoncer que les piles fonctionnent.
 
-Documenter : une tâche par commit, preuves et documentation avant livraison, contrôles avant PR,
-vérification du merge distant et réalignement des branches au repos. Distinguer l’historique et
-l’équivalence du contenu après rebase. Les branches sales ou utilisées restent intactes ; signaler
-les écarts locaux/distants sans force-push. Un worktree de preview n’est créé que pour une demande
-d’intégration transversale qui en a besoin ; il ne se déduit pas de la simple création des couches.
+## 11. Livrables
 
 Terminer par ce qui a été configuré, les couches et chemins, les commandes utilisables, les preuves
 observées et les points non réalisés. Ne pas confondre « consignes présentes », « agent lancé »,

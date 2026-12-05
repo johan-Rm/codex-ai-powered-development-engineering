@@ -10,21 +10,39 @@ metadata:
 
 # Consolidation · 01 Interview
 
-## Consignes impératives
+## 1. Objectif
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+Clarifier un constat de consolidation et documenter une proposition de convention technique à examiner.
 
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+## 2. Périmètre
 
-Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
+### Responsabilités
 
-## Entrée
+Écrire uniquement le brouillon de cadrage dans l’emplacement autorisé du dépôt principal.
+
+### Hors périmètre
+
+Ne pas modifier le produit ni sa documentation de référence, lancer de tests ou préparer les cartes.
+
+## 3. Prérequis
+
+Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
+
+## 4. Entrées
 
 Le constat de consolidation peut être **formulé directement par l’humain dans la session** ou **provenir d’un outil tiers de gestion de projet**, par exemple sous la forme d’une carte ou d’un ticket. Il peut également résulter d’une revue ou d’une observation ; aucune demande de développement préalable n’est nécessaire.
 
 S’appuyer sur le constat et sur les éléments de contexte et de documentation disponibles pour préparer l’échange. Si le constat provient d’un outil tiers, conserver sa référence afin de pouvoir retrouver la source.
 
-## Contexte de la demande
+## 5. Références
+
+Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+
+Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+
+## 6. Principes et contraintes
+
+Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
 
 Identifier le **projet concerné** et prendre connaissance des instructions applicables et des documents liés à la demande.
 
@@ -32,7 +50,7 @@ S’appuyer sur les informations disponibles pour préparer l’interview. Signa
 
 Respecter le périmètre demandé et préserver les éléments existants. **Ne pas déléguer ni passer à une autre étape** sans instruction explicite.
 
-## Procédure
+## 7. Workflow
 
 Rechercher une demande ou un brouillon existant et lire les décisions déjà prises. Distinguer **faits, hypothèses, propositions et questions ouvertes**. Ne pas redemander une décision déjà prise ni présenter une proposition comme approuvée.
 
@@ -56,16 +74,22 @@ Après confirmation, appliquer le skill `ai-development-engineering-documenter-d
 
 **Ne pas modifier le code, les conventions en vigueur ni leurs contrôles.** Ne pas lancer le découpage : il relève de l’étape 02 Analyse / découpage.
 
-## Sortie et preuve
+### Passage à l’étape suivante
+
+Une fois le cadrage confirmé et documenté, l’étape **02 Analyse / découpage** peut être engagée avec le skill `ai-development-engineering-analyser-decouper-consolidation`, sur instruction explicite et sans enchaînement automatique.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+En cas de **constat invérifiable** ou d’**intention ambiguë**, préciser les informations manquantes sans inventer de règle.
+
+## 10. Critères de validation
+
+Le cadrage restitue le besoin confirmé, les décisions prises et les questions ouvertes.
+
+## 11. Livrables
 
 **Sortie :** proposition documentée, exemples du constat et critères de conformité à analyser ; aucune règle adoptée implicitement.
 
 **Preuve :** restitution confirmée et chemin du document.
-
-## Arrêt
-
-En cas de **constat invérifiable** ou d’**intention ambiguë**, préciser les informations manquantes sans inventer de règle.
-
-## Prochaine étape
-
-Une fois le cadrage confirmé et documenté, l’étape **02 Analyse / découpage** peut être engagée avec le skill `ai-development-engineering-analyser-decouper-consolidation`, sur instruction explicite et sans enchaînement automatique.

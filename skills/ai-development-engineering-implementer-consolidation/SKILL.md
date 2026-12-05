@@ -10,13 +10,29 @@ metadata:
 
 # Consolidation · 03 Implémentation
 
-## Consignes impératives
+## 1. Objectif
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+Réaliser toutes les cartes d’une consolidation, créer un commit local par tâche et présenter la demande complète à la vérification humaine.
 
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+## 2. Périmètre
 
-## Entrée
+### Responsabilités
+
+Modifier uniquement les fichiers autorisés par les cartes dans le worktree de la demande : code, tests, contrôles et traces de suivi selon le type de demande.
+
+### Hors périmètre
+
+Ne pas modifier la documentation de référence dans `docs/`. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
+
+## 3. Prérequis
+
+Avant toute écriture, vérifier le chemin absolu, la branche, l’index et `git status --porcelain=v1 --untracked-files=all`, ainsi que les missions actives.
+
+**Un worktree occupé ou portant du travail étranger bloque le démarrage** ; ne pas nettoyer ou committer ce travail pour le rendre artificiellement disponible. Une reprise conserve les seuls changements identifiés de sa mission, y compris ses cartes préparées à l’analyse.
+
+**Un arbre propre ne prouve pas la disponibilité**.
+
+## 4. Entrées
 
 Fournir le **numéro de demande `DEM-*`**. Vérifier que la demande existe, que son type est **consolidation** et qu’elle est analysée et découpée, avec ses décisions de règle confirmées, cartes et worktree unique de demande. Si le type ne correspond pas ou ne peut pas être établi, arrêter et signaler le problème.
 
@@ -24,7 +40,13 @@ Par défaut, implémenter **toutes les tâches de la demande**, avec un commit l
 
 Si le worktree de la demande est occupé par une autre mission, préserver son travail et signaler le blocage.
 
-## Contexte et conventions du projet
+## 5. Références
+
+Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+
+Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+
+## 6. Principes et contraintes
 
 Lire les instructions du projet, la demande et ses cartes. Lire les README existants de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers ; appliquer leurs rôles, responsabilités et conventions techniques à leurs périmètres respectifs.
 
@@ -36,15 +58,7 @@ L’invocation autorise un commit local distinct par tâche terminée, comprenan
 
 Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
 
-## Vérification du worktree avant démarrage
-
-Avant toute écriture, vérifier le chemin absolu, la branche, l’index et `git status --porcelain=v1 --untracked-files=all`, ainsi que les missions actives.
-
-**Un worktree occupé ou portant du travail étranger bloque le démarrage** ; ne pas nettoyer ou committer ce travail pour le rendre artificiellement disponible. Une reprise conserve les seuls changements identifiés de sa mission, y compris ses cartes préparées à l’analyse.
-
-**Un arbre propre ne prouve pas la disponibilité**.
-
-## Procédure
+## 7. Workflow
 
 Lire la demande et les cartes préparées dans le worktree unique de la demande. Conserver leur traçabilité et leur type de couche.
 
@@ -78,14 +92,20 @@ Tracer le verdict et sa portée dans les documents de la demande ; après créat
 
 Après validation de chaque tâche, la vérification humaine finale porte sur la demande complète, sauf périmètre explicitement limité par l’humain. Une tâche réellement bloquée doit être signalée ; ne pas annoncer la demande entièrement implémentée si des travaux requis restent à faire.
 
-## Sortie et preuve
-
-**Résultat attendu :** Un commit initial par tâche réalisée, tests, preuves et matrice à jour. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
-
-## Arrêt
-
-**Situation bloquante :** Travail étranger, worktree occupé, dépendance intersession sans commit disponible, échec de contrôle, besoin de changement du cadre ou dépassement de périmètre : préserver le travail et signaler le blocage réel. Aucun travail sur une autre tâche avant validation du changement présenté et création de son commit.
-
-## Prochaine étape
+### Passage à l’étape suivante
 
 Une fois l’implémentation prête, l’étape **04 Vérification / arbitrage** permet à l’humain d’examiner la consolidation et de donner son verdict. Utiliser le skill `ai-development-engineering-verifier-arbitrer-consolidation` sur instruction explicite, sans l’enchaîner automatiquement.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+Travail étranger, worktree occupé, dépendance intersession sans commit disponible, échec de contrôle, besoin de changement du cadre ou dépassement de périmètre : préserver le travail et signaler le blocage réel. Aucun travail sur une autre tâche avant validation du changement présenté et création de son commit.
+
+## 10. Critères de validation
+
+Chaque tâche réalisée respecte sa carte et ses critères. Les contrôles ciblés et les commits réels sont identifiés, sans confondre réussite technique et verdict humain.
+
+## 11. Livrables
+
+Un commit initial par tâche réalisée, tests, preuves et matrice à jour. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.

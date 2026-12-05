@@ -10,19 +10,37 @@ metadata:
 
 # Consolidation · 02 Analyse / découpage
 
-## Consignes impératives
+## 1. Objectif
+
+Analyser une convention dans toute la base, confirmer les décisions nécessaires et préparer toutes les cartes de consolidation.
+
+## 2. Périmètre
+
+### Responsabilités
+
+Écrire le brouillon de demande et ses traces dans le dépôt principal et le document, les cartes et la matrice dans le worktree autorisé de la demande. Créer ou reprendre uniquement la branche et le worktree de cette demande.
+
+### Hors périmètre
+
+Ne pas implémenter ni modifier la documentation de référence, les conventions ou les contrôles.
+
+## 3. Prérequis
+
+Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
+
+## 4. Entrées
+
+Proposition de convention et périmètre à analyser ; aucun livrable de développement requis.
+
+## 5. Références
 
 Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
+## 6. Principes et contraintes
+
 Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles. Identifier les contrôles à prévoir pour les étapes suivantes.
-
-## Entrée
-
-Proposition de convention et périmètre à analyser ; aucun livrable de développement requis.
-
-## Contexte et conventions du projet
 
 Lire les instructions du projet, la demande ou carte fournie et les README applicables. Résoudre les chemins, couches, branches, commandes de tests et qualité depuis le projet ; annoncer les valeurs utilisées et les inconnues, sans imposer de valeurs personnelles.
 
@@ -32,7 +50,7 @@ Ne pas rebaser une branche occupée. Commit, push, PR et merge nécessitent l’
 
 **Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
 
-## Procédure
+## 7. Workflow
 
 Examiner toutes les zones concernées par la règle, en respectant les exclusions du projet et sans parcourir les copies de worktrees comme des occurrences supplémentaires. Relever fichiers, occurrences conformes, écarts, exceptions et limites.
 
@@ -54,14 +72,20 @@ Dans VS Code, rattacher la conversation courante au worktree identifié avant de
 
 Appliquer le skill `ai-development-engineering-materialiser-demande` pour créer le document de demande depuis le brouillon confirmé, puis `ai-development-engineering-preparer-cartes` pour préparer les cartes, leur matrice et leurs dépendances. Les couches identifient les responsabilités techniques, sans affectation à des worktrees de couche. Ne pas implémenter, committer, pousser ni appeler l’étape suivante.
 
-## Sortie et preuve
-
-**Résultat attendu :** Analyse référencée et couverture explicite, décisions initiales confirmées, toutes les cartes prêtes avec leurs critères et preuves. La vérification / arbitrage du résultat intervient à l’étape 04.
-
-## Arrêt
-
-**Situation bloquante :** Zone essentielle inaccessible ou périmètre inconnu : signaler la couverture incomplète avant arbitrage.
-
-## Prochaine étape
+### Passage à l’étape suivante
 
 Une fois l’analyse et les cartes prêtes, l’étape **03 Implémentation** peut être engagée avec le skill `ai-development-engineering-implementer-consolidation`, sur instruction explicite et sans enchaînement automatique.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+Zone essentielle inaccessible ou périmètre inconnu : signaler la couverture incomplète avant arbitrage.
+
+## 10. Critères de validation
+
+Le découpage couvre le périmètre confirmé ; chaque carte identifie ses critères et dépendances.
+
+## 11. Livrables
+
+Analyse référencée et couverture explicite, décisions initiales confirmées, toutes les cartes prêtes avec leurs critères et preuves. La vérification / arbitrage du résultat intervient à l’étape 04.

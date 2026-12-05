@@ -10,21 +10,39 @@ metadata:
 
 # Développement · 01 Interview
 
-## Consignes impératives
+## 1. Objectif
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+Clarifier une demande de développement avec l’humain et documenter le besoin avant son découpage.
 
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+## 2. Périmètre
 
-Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
+### Responsabilités
 
-## Entrée
+Écrire uniquement le brouillon de cadrage dans l’emplacement autorisé du dépôt principal.
+
+### Hors périmètre
+
+Ne pas modifier le produit ni sa documentation de référence, lancer de tests ou préparer les cartes.
+
+## 3. Prérequis
+
+Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
+
+## 4. Entrées
 
 La demande de développement peut être **formulée directement par l’humain dans la session** ou **provenir d’un outil tiers de gestion de projet**, par exemple sous la forme d’une carte ou d’un ticket.
 
 S’appuyer sur la demande et sur les éléments de contexte et de documentation produit disponibles pour préparer l’échange. Si la demande provient d’un outil tiers, conserver sa référence afin de pouvoir retrouver la source.
 
-## Contexte de la demande
+## 5. Références
+
+Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
+
+Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+
+## 6. Principes et contraintes
+
+Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
 
 Identifier le **projet concerné** et prendre connaissance des instructions applicables et des documents liés à la demande.
 
@@ -32,7 +50,7 @@ S’appuyer sur les informations disponibles pour préparer l’interview. Signa
 
 Respecter le périmètre demandé et préserver les éléments existants. **Ne pas déléguer ni passer à une autre étape** sans instruction explicite.
 
-## Procédure
+## 7. Workflow
 
 Rechercher une demande ou un brouillon existant et lire les décisions déjà prises. Distinguer **faits, hypothèses, propositions et questions ouvertes**. Ne pas redemander une décision déjà prise ni présenter une proposition comme approuvée.
 
@@ -67,16 +85,22 @@ Prévoir une rubrique pour les tâches issues du découpage ; cette étape ajout
 
 **Ne pas lancer le découpage.** Une décision de besoin ne vaut pas validation d’un résultat implémenté.
 
-## Sortie et preuve
+### Passage à l’étape suivante
+
+Une fois le cadrage confirmé et documenté, l’étape **02 Analyse / découpage** peut être engagée avec le skill `ai-development-engineering-analyser-decouper-demande`, sur instruction explicite et sans enchaînement automatique.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+En cas de **besoin contradictoire** ou de **décision nécessaire absente**, garder les questions ouvertes et ne pas présenter la demande comme prête.
+
+## 10. Critères de validation
+
+Le cadrage restitue le besoin confirmé, les décisions prises et les questions ouvertes.
+
+## 11. Livrables
 
 **Sortie :** demande cadrée et référencée, décisions humaines et critères observables.
 
 **Preuve :** restitution confirmée et chemin du document.
-
-## Arrêt
-
-En cas de **besoin contradictoire** ou de **décision nécessaire absente**, garder les questions ouvertes et ne pas présenter la demande comme prête.
-
-## Prochaine étape
-
-Une fois le cadrage confirmé et documenté, l’étape **02 Analyse / découpage** peut être engagée avec le skill `ai-development-engineering-analyser-decouper-demande`, sur instruction explicite et sans enchaînement automatique.

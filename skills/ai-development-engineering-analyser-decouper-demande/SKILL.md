@@ -10,19 +10,37 @@ metadata:
 
 # Développement · 02 Analyse / découpage
 
-## Consignes impératives
+## 1. Objectif
+
+Analyser une demande de développement, ses impacts et dépendances, puis préparer toutes ses cartes et missions.
+
+## 2. Périmètre
+
+### Responsabilités
+
+Écrire le brouillon de demande et ses traces dans le dépôt principal et le document, les cartes et la matrice dans le worktree autorisé de la demande. Créer ou reprendre uniquement la branche et le worktree de cette demande.
+
+### Hors périmètre
+
+Ne pas implémenter ni modifier la documentation de référence, les conventions ou les contrôles.
+
+## 3. Prérequis
+
+Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
+
+## 4. Entrées
+
+Demande cadrée et décisions humaines identifiées.
+
+## 5. Références
 
 Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
+## 6. Principes et contraintes
+
 Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles. Identifier les contrôles à prévoir pour les étapes suivantes.
-
-## Entrée
-
-Demande cadrée et décisions humaines identifiées.
-
-## Contexte et conventions du projet
 
 Lire les instructions du projet, la demande ou carte fournie et les README applicables. Les instructions explicites de l’utilisateur priment sur les règles locales.
 
@@ -34,7 +52,7 @@ Respecter les autorisations Git du projet : une invocation peut autoriser les co
 
 **Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
 
-## Procédure
+## 7. Workflow
 
 Analyser le besoin, les impacts et les conventions applicables avant de découper. Comparer les options utiles et faire confirmer les décisions de besoin encore ouvertes, sans redemander celles déjà explicites. La sortie couvre toutes les cartes de la demande.
 
@@ -46,14 +64,20 @@ Appliquer le skill `ai-development-engineering-materialiser-demande` pour créer
 
 Réaliser le découpage en autonomie ; questionner seulement une décision de besoin manquante. Ne pas implémenter les cartes.
 
-## Sortie et preuve
-
-**Résultat attendu :** Cartes et matrice demande/tâches, ordre et dépendances, état réel des branches préparées. Preuve : chemins des cartes et états Git observés.
-
-## Arrêt
-
-**Situation bloquante :** Worktree de demande occupé, identifiant ambigu ou dépendance de réalisation sans commit : signaler les missions non prêtes sans copier le travail non commité.
-
-## Prochaine étape
+### Passage à l’étape suivante
 
 Une fois l’analyse et les cartes prêtes, l’étape **03 Implémentation** peut être engagée avec le skill `ai-development-engineering-implementer-demande`, sur instruction explicite et sans enchaînement automatique.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+Worktree de demande occupé, identifiant ambigu ou dépendance de réalisation sans commit : signaler les missions non prêtes sans copier le travail non commité.
+
+## 10. Critères de validation
+
+Le découpage couvre le périmètre confirmé ; chaque carte identifie ses critères et dépendances.
+
+## 11. Livrables
+
+Cartes et matrice demande/tâches, ordre et dépendances, état réel des branches préparées. Preuve : chemins des cartes et états Git observés.

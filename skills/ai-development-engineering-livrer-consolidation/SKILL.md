@@ -10,17 +10,35 @@ metadata:
 
 # Consolidation · 05 Livraison
 
-## Consignes impératives
+## 1. Objectif
+
+Livrer une consolidation validée avec vérification des contrôles CI/CD sur GitHub et fusion effectuée par l’humain, puis suivi local par l’agent.
+
+## 2. Périmètre
+
+### Responsabilités
+
+Mettre à jour, si nécessaire, la documentation dans le périmètre de `documenter-projet` et les seules traces autorisées. Limiter les opérations Git, la PR et le suivi aux branches et destinations autorisées.
+
+### Hors périmètre
+
+Ne pas modifier le produit, contourner les protections, fusionner à la place de l’humain ou fermer les espaces de travail.
+
+## 3. Prérequis
+
+Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
+
+## 4. Entrées
+
+Branche de consolidation vérifiée, cartes et verdicts disponibles, SHA et destinations autorisées.
+
+## 5. Références
 
 Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
-## Entrée
-
-Branche de consolidation vérifiée, cartes et verdicts disponibles, SHA et destinations autorisées.
-
-## Contexte et conventions du projet
+## 6. Principes et contraintes
 
 Lire les instructions du projet, la demande ou carte fournie et les README applicables. Résoudre les chemins, couches, branches et exigences depuis le projet ; annoncer les valeurs utilisées et les inconnues, sans imposer de valeurs personnelles.
 
@@ -32,7 +50,7 @@ L’invocation autorise les commits documentaires nécessaires, la vérification
 
 Ne pas redemander d’autorisation pour les opérations déjà autorisées. Une instruction limitée à la PR ou une restriction explicite du projet ou de l’utilisateur conserve sa limite. **Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
 
-## Procédure
+## 7. Workflow
 
 Vérifier que tous les commits et verdicts attendus sont présents sur la branche unique de la demande ; contrôler la complétude, les SHA et le diff cumulé.
 
@@ -68,14 +86,18 @@ Une fois les contrôles et protections satisfaits, l’humain effectue lui-même
 
 Ne pas lancer le suivi local post-fusion ni mettre à jour l’état local de livraison avant cette confirmation. Une fois la fusion confirmée par l’humain, la vérifier côté distant, puis appliquer le skill `ai-development-engineering-suivre-integration` pour le suivi local autorisé et sa traçabilité.
 
-## Sortie et preuve
+## 8. Scripts et outils
 
-**Résultat attendu :** Contributions contrôlées, commandes durables et dossiers de PR ; URLs seulement pour les PRs autorisées et réellement ouvertes ; SHA de fusion et suivi local lorsque demandés.
+## 9. Gestion des exceptions
 
-## Arrêt
+Carte non validée, occurrence oubliée, contrôle requis inconnu ou échoué : ne pas ouvrir de PR et exposer le travail restant.
 
-**Situation bloquante :** Carte non validée, occurrence oubliée, contrôle requis inconnu ou échoué : ne pas ouvrir de PR et exposer le travail restant.
+## 10. Critères de validation
 
-## Fin de la boucle
+La documentation modifiée a été relue par l’humain et les contrôles GitHub requis correspondent au HEAD courant. La fusion et le suivi ne sont déclarés réalisés qu’après vérification.
 
 La livraison est achevée lorsque l’intégration et le suivi requis sont vérifiés. Une livraison limitée à la PR ou un suivi requis bloqué reste à poursuivre. La clôture des espaces est distincte et peut être différée : indiquer les espaces conservés et leurs éventuels blocages, sans considérer leur conservation comme un échec de livraison.
+
+## 11. Livrables
+
+Contributions contrôlées, commandes durables et dossiers de PR ; URLs seulement pour les PRs autorisées et réellement ouvertes ; SHA de fusion et suivi local lorsque demandés.
