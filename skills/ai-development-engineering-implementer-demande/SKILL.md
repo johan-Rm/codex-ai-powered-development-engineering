@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-implementer-demande
 description: "Implémenter toutes les cartes d’une demande, créer un commit local par tâche, puis présenter la demande complète à la vérification humaine."
+metadata:
+  version: "1.0.0"
+  category: "loop-dev"
+  language: "fr"
+  tags: "implementation, testing"
 ---
 
 # Développement · 03 Implémentation
@@ -29,7 +34,7 @@ Les instructions explicites de l’utilisateur priment. Résoudre les chemins, c
 
 Préserver les modifications étrangères, les données et les `.env`. Aucun stash, reset --hard, force-push ou rebase de branche occupée. **Ne pas déléguer sans autorisation.**
 
-L’invocation autorise un commit local distinct par tâche terminée, comprenant code, tests, documentation et preuves, sans validation humaine intermédiaire. Un commit technique ne vaut jamais validation humaine.
+L’invocation autorise un commit local distinct par tâche terminée, comprenant code, tests, traces de suivi et preuves, sans validation humaine intermédiaire. Un commit technique ne vaut jamais validation humaine.
 
 Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
 
@@ -55,9 +60,9 @@ Entre sessions ou agents, une dépendance de réalisation bloque son consommateu
 
 Les dépendances entre tâches sont satisfaites par les commits présents sur la branche unique de la demande. Ne pas copier de travail non commité.
 
-Réaliser le périmètre confié avec ses tests et sa documentation. Ne pas modifier les conventions, seuils ou exceptions pour faire passer un contrôle.
+Réaliser le périmètre confié avec ses tests. Ne pas modifier les conventions, seuils ou exceptions pour faire passer un contrôle.
 
-Lorsque la tâche affecte `docs/`, appliquer le skill `ai-development-engineering-documenter-projet` et soumettre les modifications documentaires à la vérification humaine avec la tâche.
+Consulter `docs/` sans le modifier. Signaler dans le `dev-book/` les mises à jour de la documentation du projet à examiner en livraison. Pour une tâche uniquement documentaire, préparer son périmètre et ses critères sans rédiger les pages ni créer de commit vide ; conserver les traces de suivi prévues.
 
 Exécuter uniquement les contrôles ciblés utiles au changement, par exemple les tests du module modifié ou un contrôle de types. Ne pas lancer la suite complète ni répéter un contrôle réussi si rien de pertinent n’a changé. Consigner dans la carte les commandes, résultats et contrôles restant à effectuer. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
 
@@ -73,7 +78,7 @@ Une tâche réellement bloquée doit être signalée ; ne pas annoncer la demand
 
 ## Sortie et preuve
 
-**Résultat attendu :** Un commit initial par tâche, tests, documentation, preuves et matrice à jour. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
+**Résultat attendu :** Un commit initial par tâche réalisée, tests, preuves et matrice à jour. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
 
 ## Arrêt
 

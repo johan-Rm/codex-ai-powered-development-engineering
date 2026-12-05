@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-verifier-arbitrer-consolidation
 description: "Vérifier avec l’humain une consolidation entièrement implémentée et commitée, puis tracer les verdicts sans recréer les commits de tâches."
+metadata:
+  version: "1.0.0"
+  category: "loop-consolidation"
+  language: "fr"
+  tags: "revue, testing"
 ---
 
 # Consolidation · 04 Vérification / arbitrage
@@ -13,7 +18,7 @@ Consulter également la **documentation pertinente du dossier `docs/`** du proje
 
 ## Entrée
 
-Demande entièrement implémentée, cartes et commits identifiés, tests, documentation et preuves. L’humain peut explicitement limiter la vérification à certaines cartes.
+Travaux d’implémentation terminés, cartes et commits disponibles identifiés, tests et preuves. Pour une tâche uniquement documentaire, vérifier le périmètre et les critères sans rédiger le contenu ; sa relecture aura lieu en livraison. L’humain peut explicitement limiter la vérification à certaines cartes.
 
 ## Contexte et conventions du projet
 

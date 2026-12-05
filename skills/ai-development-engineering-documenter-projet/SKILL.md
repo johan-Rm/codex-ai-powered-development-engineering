@@ -1,12 +1,69 @@
 ---
 name: ai-development-engineering-documenter-projet
-description: Préparer la documentation d’une demande AIDE et la soumettre à la vérification humaine.
+description: Concevoir, corriger ou réorganiser la documentation de référence d’un projet pour qu’elle soit exacte, facile à trouver et utile au lecteur.
+metadata:
+  version: "1.0.0"
+  category: "development"
+  language: "fr"
+  tags: "documentation"
 ---
 
 # Documenter le projet
 
-Lire [documentation](../references/documentation.md), les conventions applicables et les décisions humaines. Identifier les sources et destinations documentaires concernées, sans dupliquer une référence existante.
+## 1. Objectif
 
-Pendant l’implémentation, modifier la documentation dans sa destination prévue, dans le worktree de la demande, et inclure les changements dans le commit de la tâche. Préserver la structure des README et les traces historiques ; adapter les liens nécessaires. Signaler toute destination indéterminée ou décision manquante.
+Aider le lecteur à comprendre, utiliser ou maintenir le projet sans connaître les échanges à l’origine du changement.
 
-Vérifier le diff, la structure et les liens avec les contrôles adaptés. Documenter résultats et limites, puis soumettre le contenu à la vérification humaine avec la tâche. Une vérification technique ne remplace pas la relecture humaine. Ce skill ne crée aucune autorisation Git supplémentaire.
+## 2. Périmètre
+
+### Responsabilités
+
+Créer, modifier, déplacer ou retirer des pages uniquement dans `docs/`, à l’exclusion du dossier des conventions techniques et de tout son contenu.
+
+### Hors périmètre
+
+Ne rien écrire hors de ce périmètre, y compris pour corriger un lien. La documentation des conventions techniques peut être consultée et citée, mais pas modifiée. Le suivi des demandes et la livraison relèvent des skills appelants.
+
+## 3. Prérequis
+
+Identifier le projet, son dossier `docs/` et le dossier des conventions techniques à exclure.
+
+## 4. Entrées
+
+- Besoin documentaire ou changement confirmé.
+- Pages existantes, sources vérifiables et conventions applicables.
+
+## 5. Références
+
+| Référence | Condition de consultation |
+|---|---|
+| [Conventions documentaires](../references/documentation.md) | Choisir l’emplacement, organiser la navigation et vérifier les liens. |
+
+## 6. Principes et contraintes
+
+- Expliquer le fonctionnement en vigueur, pas l’historique de la tâche.
+- Une information a une page de référence ; les autres pages y renvoient plutôt que de la recopier.
+
+## 7. Workflow
+
+1. **Identifier le besoin du lecteur.** Déterminer ce qu’il doit comprendre, décider ou faire. Si rien ne manque, n’est inexact ou n’est obsolète, ne rien modifier.
+2. **Choisir la destination.** Corriger la page de référence si elle existe. Créer une page seulement si aucune page existante ne répond au besoin ; l’insérer dans la navigation.
+3. **Adapter le texte à l’usage.** Donner des étapes et un résultat attendu pour agir, des valeurs et conditions pour retrouver un réglage, ou les raisons d’un choix pour le comprendre. Distinguer une règle d’un exemple.
+4. **Relire comme le lecteur.** Confronter les affirmations aux sources et vérifier la structure, la navigation et les liens concernés.
+
+## 8. Scripts et outils
+
+## 9. Gestion des exceptions
+
+Ne pas présenter une information incertaine comme acquise. Signaler les faits non vérifiés, les décisions manquantes et les corrections nécessaires hors périmètre.
+
+## 10. Critères de validation
+
+- Le contenu correspond aux sources vérifiées.
+- Le lecteur trouve l’information et la comprend sans connaître le contexte de la demande.
+- Les prérequis, résultats attendus et limites utiles sont précisés.
+- Les pages touchées respectent la structure du projet et leurs renvois restent valides.
+
+## 11. Livrables
+
+Pages mises à jour ou constat motivé qu’aucune modification n’est utile. Indiquer les vérifications effectuées et leurs limites.

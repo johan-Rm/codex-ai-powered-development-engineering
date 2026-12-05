@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-livrer-demande
 description: "Livrer une demande de développement avec vérification des contrôles CI/CD sur GitHub et fusion effectuée par l’humain, puis suivi local par l’agent."
+metadata:
+  version: "1.0.0"
+  category: "loop-dev"
+  language: "fr"
+  tags: "livraison, testing, integration"
 ---
 
 # Développement · 05 Livraison
@@ -13,7 +18,7 @@ Consulter également la **documentation pertinente du dossier `docs/`** du proje
 
 ## Entrée
 
-Branche réunissant tous les commits de tâches validées et documentation à jour.
+Branche réunissant les commits attendus des tâches réalisées et leurs verdicts.
 
 ## Contexte et conventions du projet
 
@@ -38,6 +43,10 @@ Inventorier avant livraison les worktrees, les missions, les modifications et le
 Lire les règles d’intégration et de suivi du projet et les autorisations `AGENTS.md`. Si elles imposent encore la reconstitution ou les couches permanentes, signaler leur divergence et respecter les instructions explicites de l’utilisateur.
 
 Respecter les préconditions de suivi applicables après intégration du commit unique. Respecter les limites explicites de l’utilisateur, notamment une demande limitée à la PR.
+
+### Documentation du projet
+
+Appliquer le skill [documenter-projet](../ai-development-engineering-documenter-projet/SKILL.md) avant de préparer la PR, y compris pour une demande uniquement documentaire. Si une mise à jour est pertinente, faire relire le contenu par l’humain, puis committer la version approuvée avec le skill `ai-development-engineering-commit`. Sinon, ne rien modifier.
 
 ### Contrôles et PR
 

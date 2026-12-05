@@ -1,6 +1,11 @@
 ---
 name: ai-development-engineering-livrer-consolidation
 description: "Livrer une consolidation validée avec vérification des contrôles CI/CD sur GitHub et fusion effectuée par l’humain, puis suivi local par l’agent."
+metadata:
+  version: "1.0.0"
+  category: "loop-consolidation"
+  language: "fr"
+  tags: "livraison, testing, integration"
 ---
 
 # Consolidation · 05 Livraison
@@ -13,7 +18,7 @@ Consulter également la **documentation pertinente du dossier `docs/`** du proje
 
 ## Entrée
 
-Branche de consolidation validée à l’étape 05, cartes validées et commitées, SHA et destinations autorisées.
+Branche de consolidation vérifiée, cartes et verdicts disponibles, SHA et destinations autorisées.
 
 ## Contexte et conventions du projet
 
@@ -36,6 +41,10 @@ Inventorier avant livraison les worktrees, les missions, les modifications et le
 Lire les règles d’intégration et de suivi du projet et les autorisations `AGENTS.md`. Si elles imposent encore la reconstitution ou les couches permanentes, signaler leur divergence et respecter les instructions explicites de l’utilisateur.
 
 Respecter les préconditions de suivi applicables après intégration du commit unique. Respecter les limites explicites de l’utilisateur, notamment une demande limitée à la PR.
+
+### Documentation du projet
+
+Appliquer le skill [documenter-projet](../ai-development-engineering-documenter-projet/SKILL.md) avant de préparer la PR, y compris pour une demande uniquement documentaire. Si une mise à jour est pertinente, faire relire le contenu par l’humain, puis committer la version approuvée avec le skill `ai-development-engineering-commit`. Sinon, ne rien modifier.
 
 ### Contrôles et PR
 
