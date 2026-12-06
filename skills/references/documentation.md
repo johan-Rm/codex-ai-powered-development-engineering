@@ -23,6 +23,7 @@
 
 - Commencer chaque document explicatif par une courte citation Markdown (`>`) après son titre principal. Les README et sommaires sont exemptés ; aucune citation supplémentaire n’est exigée dans les sous-sections.
 - Utiliser des titres précis et des paragraphes courts. Supprimer répétitions, détails inutiles et formulations superflues.
+- Décrire ce que fait l’élément. Mentionner ce qu’il ne fait pas seulement si cette précision évite une erreur concrète d’usage ou d’interprétation.
 - Employer « convention technique » pour désigner une règle technique du projet.
 - Présenter « Rôle et responsabilités » des README comme une liste de responsabilités, sans renvoi documentaire ni inventaire de scripts ou de fichiers de tests.
 - Définir les conventions techniques dans le README concerné. Les guides les expliquent et y renvoient sans les recopier.
