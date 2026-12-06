@@ -1,6 +1,6 @@
 ---
 name: ai-development-engineering-verifier-arbitrer-demande
-description: "Accompagner la vérification humaine d’une demande entièrement implémentée et commitée, puis tracer les verdicts sans recréer les commits de tâches."
+description: "Accompagner la vérification humaine d’une demande entièrement implémentée et commitée, en écrivant les tests reportés, puis tracer les verdicts sans recréer les commits de tâches."
 metadata:
   version: "1.0.0"
   category: "loop-dev"
@@ -12,17 +12,17 @@ metadata:
 
 ## 1. Objectif
 
-Accompagner la vérification humaine d’une demande entièrement implémentée et commitée, puis tracer les verdicts sans recréer les commits de tâches.
+Accompagner la vérification humaine d’une demande entièrement implémentée et commitée, en écrivant les tests reportés, puis tracer les verdicts sans recréer les commits de tâches.
 
 ## 2. Périmètre
 
 ### Responsabilités
 
-Après verdict explicite, écrire et committer uniquement les traces de verdict autorisées dans la demande et les cartes concernées.
+Écrire ou adapter les tests reportés par l’implémentation. Après validation humaine explicite des vérifications et du contenu présenté, créer un commit local distinct pour ces tests et tracer le verdict dans la demande et les cartes concernées.
 
 ### Hors périmètre
 
-Ne modifier ni code, ni tests, ni documentation de référence. Aucun push, PR ou merge.
+Ne modifier ni code hors tests ni documentation du projet. Aucun push, PR ou merge.
 
 ## 3. Prérequis
 
@@ -30,7 +30,7 @@ Identifier le projet, le périmètre et les instructions applicables avant d’i
 
 ## 4. Entrées
 
-Travaux d’implémentation terminés, cartes et commits disponibles identifiés, tests et preuves. Pour une tâche uniquement documentaire, vérifier le périmètre et les critères sans rédiger le contenu ; sa relecture aura lieu en livraison. L’humain peut explicitement limiter la vérification à certaines cartes.
+Travaux d’implémentation terminés, cartes et commits disponibles identifiés, tests existants, tests reportés et preuves disponibles. Pour une tâche uniquement documentaire, vérifier le périmètre et les critères sans rédiger le contenu ; sa relecture aura lieu en livraison. L’humain peut explicitement limiter la vérification à certaines cartes.
 
 ## 5. Références
 
@@ -44,7 +44,7 @@ Lire les instructions du projet, la demande et ses cartes. Les instructions expl
 
 Aucun stash, reset --hard, force-push ou rebase de branche occupée. Ne pas déléguer ni enchaîner automatiquement une autre étape.
 
-Les commits de tâches sont déjà créés à l’implémentation ; ils ne constituent pas un verdict humain. L’invocation autorise les seules traces documentaires nécessaires après verdict explicite. Aucun nouveau développement, push, PR ou merge ici.
+Les commits de tâches sont déjà créés à l’implémentation ; ils ne constituent pas un verdict humain. L’invocation autorise les changements de tests reportés et, après validation explicite, leur commit distinct et les traces de verdict nécessaires.
 
 ## 7. Workflow
 
@@ -54,15 +54,19 @@ Présenter la couverture de la demande complète, les comportements observables,
 
 Ne pas réécrire l’historique pour imposer rétroactivement un format.
 
-Avant le verdict, le vérificateur humain lance lui-même la suite complète prévue par le projet sur la version présentée. L’agent fournit les commandes et les prérequis, puis consigne le résultat et le SHA réellement testé.
+Appliquer le skill [ai-development-engineering-ecrire-tests](../ai-development-engineering-ecrire-tests/SKILL.md) pour écrire ou adapter les tests nécessaires aux comportements et critères des cartes examinées. Exécuter les contrôles ciblés et présenter le diff des tests, les résultats et leurs limites avant le verdict. Identifier la version vérifiée par le SHA de base et, si les tests ne sont pas encore commités, par le diff exact présenté.
+
+Avant le verdict, le vérificateur humain lance lui-même la suite complète prévue par le projet sur la version présentée. L’agent fournit les commandes et les prérequis, puis consigne le résultat et la version réellement testée.
 
 Attendre un verdict libre dans le chat, sans formulaire interactif : l’humain valide, ajuste, diffère ou rejette. Une validation globale couvre seulement les cartes présentées. **Ne déduire aucun verdict du silence, des tests ou de l’invocation.**
 
 ### Après le verdict
 
-Après verdict explicite, appliquer le skill `ai-development-engineering-tracer-verdict` pour le rattacher aux cartes et commits examinés et créer les seules traces documentaires autorisées.
+Si le verdict valide les vérifications et le diff des tests, vérifier que ce diff est inchangé, puis appliquer le skill `ai-development-engineering-commit` pour créer un commit local des seuls tests, distinct des commits d’implémentation et de verdict. Ne pas créer de commit de tests en l’absence de changement validé.
 
-Une correction retourne à l’implémentation, puis à une nouvelle vérification ; un changement de besoin retourne à l’analyse. Ne pas coder durant la vérification. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
+Après verdict explicite, appliquer le skill `ai-development-engineering-tracer-verdict` pour le rattacher aux cartes et commits examinés, en reliant le commit de tests au diff validé et à la version testée.
+
+Une correction du code hors tests retourne à l’implémentation, puis à une nouvelle vérification. Un ajustement des tests reportés reste dans cette étape et doit être présenté à nouveau avant commit. Un changement de besoin retourne à l’analyse. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
 
 ### Passage à l’étape suivante
 
@@ -80,4 +84,4 @@ Les résultats de la suite exécutée par l’humain et le verdict explicite son
 
 ## 11. Livrables
 
-Verdict explicite de la demande, associé aux cartes et commits présentés ; couverture, corrections et éventuels critères non vérifiés identifiés. Une demande acceptée reste à préparer pour livraison.
+Verdict explicite de la demande, associé aux cartes et commits présentés, et SHA du commit distinct des tests validés, le cas échéant ; couverture, corrections et éventuels critères non vérifiés identifiés. Une demande acceptée reste à préparer pour livraison.

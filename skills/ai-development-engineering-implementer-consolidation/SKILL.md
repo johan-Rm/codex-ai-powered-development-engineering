@@ -18,11 +18,11 @@ Réaliser toutes les cartes d’une consolidation, créer un commit local par t�
 
 ### Responsabilités
 
-Modifier uniquement les fichiers autorisés par les cartes dans le worktree de la demande : code, tests, contrôles et traces de suivi selon le type de demande.
+Modifier uniquement les fichiers autorisés par les cartes dans le worktree de la demande : code, contrôles et traces de suivi selon le type de demande, ainsi que les tests dont l’écriture dans `codebase-integrity/` est l’objet de la carte.
 
 ### Hors périmètre
 
-Ne pas modifier la documentation de référence dans `docs/`. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
+Ne pas rédiger ni modifier la documentation du projet pendant l’implémentation ; sa rédaction reste en livraison. Les traces de suivi et les cartes déjà préparées ne sont pas de la documentation du projet. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
 
 ## 3. Prérequis
 
@@ -54,7 +54,7 @@ Les instructions explicites de l’utilisateur priment. Résoudre les chemins, c
 
 Préserver les modifications étrangères, les données et les `.env`. Aucun stash, reset --hard, force-push ou rebase de branche occupée. **Ne pas déléguer sans autorisation.**
 
-L’invocation autorise un commit local distinct par tâche terminée, comprenant code, tests, traces de suivi et preuves, après validation humaine explicite du changement correspondant. Un commit technique ne vaut jamais validation humaine.
+L’invocation autorise un commit local distinct par tâche terminée, comprenant code, traces de suivi et preuves, ainsi que les tests de `codebase-integrity/` dont l’écriture est l’objet de la carte, après validation humaine explicite du changement correspondant. Un commit technique ne vaut jamais validation humaine.
 
 Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
 
@@ -74,7 +74,7 @@ Entre sessions ou agents, une dépendance de réalisation bloque son consommateu
 
 Les dépendances entre tâches sont satisfaites par les commits présents sur la branche unique de la demande. Ne pas copier de travail non commité.
 
-Réaliser le périmètre confié avec ses corrections, contrôles et tests. Ne pas modifier une convention, un seuil ou une exception au-delà des arbitrages confirmés à l’étape 02 pour faire passer un contrôle.
+Pour une carte de refactorisation ou de correction de code, ne pas écrire ni modifier les tests associés à cette étape : les reporter à l’étape 04 Vérification / arbitrage. Si l’objet de la carte est d’écrire ou de modifier des tests dans `codebase-integrity/`, appliquer le skill [ai-development-engineering-ecrire-tests](../ai-development-engineering-ecrire-tests/SKILL.md) pendant l’implémentation et inclure ces tests dans le commit initial de la carte après validation humaine. Ne pas modifier une convention, un seuil ou une exception au-delà des arbitrages confirmés à l’étape 02 pour faire passer un contrôle.
 
 Identifier le README responsable où documenter les règles et tester les contrôles sur cas conformes, écarts et exceptions ; une décision de règle manquante retourne à l’étape 02.
 
@@ -108,4 +108,4 @@ Chaque tâche réalisée respecte sa carte et ses critères. Les contrôles cibl
 
 ## 11. Livrables
 
-Un commit initial par tâche réalisée, tests, preuves et matrice à jour. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
+Un commit initial par tâche réalisée, preuves et matrice à jour. Identifier les tests reportés à la vérification et les tests de `codebase-integrity/` déjà commités au titre de leur carte. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
