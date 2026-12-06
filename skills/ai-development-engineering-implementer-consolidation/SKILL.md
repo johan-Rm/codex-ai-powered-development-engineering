@@ -18,11 +18,11 @@ Réaliser toutes les cartes d’une consolidation, créer un commit local par t�
 
 ### Responsabilités
 
-Modifier uniquement les fichiers autorisés par les cartes dans le worktree de la demande : code, contrôles et traces de suivi selon le type de demande, ainsi que les tests dont l’écriture dans `codebase-integrity/` est l’objet de la carte.
+Modifier uniquement les fichiers autorisés par les cartes dans le worktree de la demande : code, contrôles, traces de suivi, documentation qui constitue un livrable explicite de la carte et tests dont l’écriture dans `codebase-integrity/` est l’objet de la carte.
 
 ### Hors périmètre
 
-Ne pas rédiger ni modifier la documentation du projet pendant l’implémentation ; sa rédaction reste en livraison. Les traces de suivi et les cartes déjà préparées ne sont pas de la documentation du projet. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
+Reporter à la livraison les mises à jour documentaires qui accompagnent un changement technique sans constituer un livrable explicite de la carte. Les traces de suivi et les cartes déjà préparées ne sont pas de la documentation du projet. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
 
 ## 3. Prérequis
 
@@ -54,7 +54,7 @@ Les instructions explicites de l’utilisateur priment. Résoudre les chemins, c
 
 Préserver les modifications étrangères, les données et les `.env`. Aucun stash, reset --hard, force-push ou rebase de branche occupée. **Ne pas déléguer sans autorisation.**
 
-L’invocation autorise un commit local distinct par tâche terminée, comprenant code, traces de suivi et preuves, ainsi que les tests de `codebase-integrity/` dont l’écriture est l’objet de la carte, après validation humaine explicite du changement correspondant. Un commit technique ne vaut jamais validation humaine.
+L’invocation autorise un commit local distinct par tâche terminée, comprenant les changements autorisés par la carte, les traces de suivi et les preuves, ainsi que les tests de `codebase-integrity/` dont l’écriture est l’objet de la carte, après validation humaine explicite du changement correspondant. Un commit technique ne vaut jamais validation humaine.
 
 Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
 
@@ -78,7 +78,7 @@ Pour une carte de refactorisation ou de correction de code, ne pas écrire ni mo
 
 Identifier le README responsable où documenter les règles et tester les contrôles sur cas conformes, écarts et exceptions ; une décision de règle manquante retourne à l’étape 02.
 
-Consulter `docs/` sans le modifier. Signaler dans le `dev-book/` les mises à jour de la documentation du projet à examiner en livraison. Pour une tâche uniquement documentaire, préparer son périmètre et ses critères sans rédiger les pages ni créer de commit vide ; conserver les traces de suivi prévues.
+Lorsqu’une carte demande un livrable documentaire, rédiger ou mettre à jour le contenu prévu, contrôler son exactitude par rapport aux sources, ses liens et sa couverture des critères, puis présenter le diff à l’humain avant le commit de la tâche. Par exemple, une carte qui demande une cartographie des tests produit la cartographie elle-même, pas seulement ses critères. Appliquer cette règle carte par carte, y compris dans une consolidation mixte. Signaler dans le `dev-book/` les mises à jour documentaires d’accompagnement à examiner en livraison.
 
 Exécuter uniquement les contrôles ciblés utiles au changement, par exemple les tests du module modifié ou un contrôle de types. Ne pas lancer la suite complète ni répéter un contrôle réussi si rien de pertinent n’a changé. Consigner dans la carte les commandes, résultats et contrôles restant à effectuer. Pour préparer et créer chaque commit autorisé, appliquer le skill `ai-development-engineering-commit`.
 
@@ -108,4 +108,4 @@ Chaque tâche réalisée respecte sa carte et ses critères. Les contrôles cibl
 
 ## 11. Livrables
 
-Un commit initial par tâche réalisée, preuves et matrice à jour. Identifier les tests reportés à la vérification et les tests de `codebase-integrity/` déjà commités au titre de leur carte. Les tâches uniquement documentaires restent à rédiger en livraison. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.
+Un commit initial par tâche réalisée, preuves et matrice à jour. Identifier les tests reportés à la vérification et les tests de `codebase-integrity/` déjà commités au titre de leur carte. Les livrables documentaires demandés par les cartes sont inclus dans leurs commits de tâche. Restitution de la demande complète prête pour vérification humaine, avec les SHA réels et les éventuels blocages ; aucun verdict humain supposé.

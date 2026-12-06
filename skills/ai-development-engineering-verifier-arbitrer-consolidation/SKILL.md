@@ -30,7 +30,7 @@ Identifier le projet, le périmètre et les instructions applicables avant d’i
 
 ## 4. Entrées
 
-Travaux d’implémentation terminés, cartes et commits disponibles identifiés, tests existants, tests reportés et preuves disponibles. Pour une tâche uniquement documentaire, vérifier le périmètre et les critères sans rédiger le contenu ; sa relecture aura lieu en livraison. L’humain peut explicitement limiter la vérification à certaines cartes.
+Travaux d’implémentation terminés, cartes et commits disponibles identifiés, tests existants, tests reportés et preuves disponibles. L’humain peut explicitement limiter la vérification à certaines cartes.
 
 ## 5. Références
 
@@ -54,11 +54,13 @@ Présenter la couverture de la demande complète, les comportements observables,
 
 Confronter les résultats aux arbitrages de l’étape 02 : occurrences couvertes, exceptions, écarts détectés et cas conformes acceptés. Distinguer réussite du contrôle et adéquation de la règle ; fournir les commandes reproductibles, préconditions et preuves positives et négatives.
 
+Pour une carte dont la documentation est un livrable, relire le contenu commité avec l’humain au regard des critères et des preuves ; si le livrable manque ou doit être corrigé, retourner à l’implémentation avant le verdict. Ne pas écrire de tests uniquement parce que la carte est documentaire.
+
 Vérifier que le contenu présenté correspond toujours à ces commits et relever tout diff supplémentaire. Ne pas réécrire l’historique pour imposer rétroactivement un format.
 
 Appliquer le skill [ai-development-engineering-ecrire-tests](../ai-development-engineering-ecrire-tests/SKILL.md) pour écrire ou adapter les tests reportés des cartes de refactorisation ou de correction. Pour une carte d’écriture de tests dans `codebase-integrity/`, vérifier les tests déjà commités sans les réécrire à cette étape. Exécuter les contrôles ciblés et présenter le diff des tests, les résultats et leurs limites avant le verdict. Identifier la version vérifiée par le SHA de base et, si les tests ne sont pas encore commités, par le diff exact présenté.
 
-Avant le verdict, le vérificateur humain lance lui-même la suite complète prévue par le projet sur la version présentée. L’agent fournit les commandes et les prérequis, puis consigne le résultat et la version réellement testée.
+Avant le verdict, le vérificateur humain lance lui-même la suite complète prévue par le projet et applicable à la demande sur la version présentée. L’agent fournit les commandes et les prérequis, puis consigne le résultat et la version réellement testée.
 
 Attendre un verdict libre dans le chat, sans formulaire interactif : l’humain valide, ajuste, diffère ou rejette. Une validation globale couvre seulement les cartes présentées. **Ne déduire aucun verdict du silence, des tests ou de l’invocation.**
 
@@ -68,7 +70,7 @@ Si le verdict valide les vérifications et le diff des tests, vérifier que ce d
 
 Après verdict explicite, appliquer le skill `ai-development-engineering-tracer-verdict` pour le rattacher aux cartes et commits examinés, en reliant le commit de tests au diff validé et à la version testée.
 
-Une correction du code hors tests retourne à l’implémentation, puis à une nouvelle vérification. Un ajustement des tests reportés reste dans cette étape et doit être présenté à nouveau avant commit. Un changement de besoin retourne à l’analyse. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
+Une correction du code hors tests ou d’un livrable documentaire retourne à l’implémentation, puis à une nouvelle vérification. Un ajustement des tests reportés reste dans cette étape et doit être présenté à nouveau avant commit. Un changement de besoin retourne à l’analyse. Conserver les commits existants ; aucun amend ni réécriture de branche partagée.
 
 ### Passage à l’étape suivante
 
@@ -82,7 +84,7 @@ Preuve manquante, verdict absent, contenu différent des commits présentés ou 
 
 ## 10. Critères de validation
 
-Les résultats de la suite exécutée par l’humain et le verdict explicite sont distincts et associés au périmètre réellement vérifié.
+Les résultats de la suite exécutée par l’humain, lorsqu’elle s’applique, et le verdict explicite sont distincts et associés au périmètre réellement vérifié.
 
 ## 11. Livrables
 

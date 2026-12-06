@@ -18,7 +18,7 @@ Livrer une consolidation validée avec vérification des contrôles CI/CD sur Gi
 
 ### Responsabilités
 
-Mettre à jour, si nécessaire, la documentation dans le périmètre de `documenter-projet` et les seules traces autorisées. Limiter les opérations Git, la PR et le suivi aux branches et destinations autorisées.
+Mettre à jour, si nécessaire, la documentation d’accompagnement dans le périmètre de `documenter-projet` et les seules traces autorisées. Limiter les opérations Git, la PR et le suivi aux branches et destinations autorisées.
 
 ### Hors périmètre
 
@@ -62,7 +62,9 @@ Respecter les préconditions de suivi applicables après intégration du commit 
 
 ### Documentation du projet
 
-Appliquer le skill [documenter-projet](../ai-development-engineering-documenter-projet/SKILL.md) avant de préparer la PR, y compris pour une demande uniquement documentaire. Si une mise à jour est pertinente, faire relire le contenu par l’humain, puis committer la version approuvée avec le skill `ai-development-engineering-commit`. Sinon, ne rien modifier.
+Vérifier que les livrables documentaires demandés par les cartes sont déjà commités et validés, y compris pour une consolidation uniquement documentaire. Ne pas les rédiger ni les corriger en livraison : s’ils manquent ou doivent être corrigés, retourner à l’implémentation puis à la vérification avant d’ouvrir la PR.
+
+Pour les seules mises à jour documentaires d’accompagnement nécessaires, appliquer le skill [documenter-projet](../ai-development-engineering-documenter-projet/SKILL.md) avant de préparer la PR, faire relire le contenu par l’humain, puis committer la version approuvée avec le skill `ai-development-engineering-commit`. Sinon, ne rien modifier.
 
 ### Contrôles et PR
 
