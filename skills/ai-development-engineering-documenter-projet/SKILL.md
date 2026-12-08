@@ -38,6 +38,7 @@ Identifier le projet, son dossier `docs/` et le dossier des conventions techniqu
 | Référence | Condition de consultation |
 |---|---|
 | [Conventions documentaires](../references/documentation.md) | Choisir l’emplacement, organiser la navigation et vérifier les liens. |
+| [Gabarit de page documentaire](../references/template_page_documentation.md) | Consulter avant de créer ou de réviser un guide, une explication ou une page de référence. Ne pas appliquer aux sommaires ni aux documents de conventions techniques. |
 
 ## 6. Principes et contraintes
 
@@ -48,7 +49,7 @@ Identifier le projet, son dossier `docs/` et le dossier des conventions techniqu
 
 1. **Identifier le besoin du lecteur.** Déterminer ce qu’il doit comprendre, décider ou faire. Si rien ne manque, n’est inexact ou n’est obsolète, ne rien modifier.
 2. **Choisir la destination.** Corriger la page de référence si elle existe. Créer une page seulement si aucune page existante ne répond au besoin ; l’insérer dans la navigation.
-3. **Adapter le texte à l’usage.** Donner des étapes et un résultat attendu pour agir, des valeurs et conditions pour retrouver un réglage, ou les raisons d’un choix pour le comprendre. Distinguer une règle d’un exemple.
+3. **Rédiger avec le gabarit.** Pour une nouvelle page documentaire, partir du gabarit et adapter ses sections au sujet et aux conventions applicables. Pour une page existante, s’appuyer sur le gabarit sans restructurer les parties non concernées. Ne pas recopier les commentaires d’aide dans la page finale.
 4. **Relire comme le lecteur.** Confronter les affirmations aux sources et vérifier la structure, la navigation et les liens concernés.
 
 ## 8. Scripts et outils
