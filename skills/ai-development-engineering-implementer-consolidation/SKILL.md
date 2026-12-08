@@ -46,6 +46,8 @@ Avant toute autre lecture liée à la mission, **lire impérativement les fichie
 
 Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
 
+Utiliser le [gabarit de README de conventions techniques](../references/template_readme_conventions.md) pour rédiger un nouveau document ou réorganiser ses rubriques. Dans un README existant, ajouter chaque nouvelle convention sous un titre H3 (`###`) dans « Conventions techniques ». Pour compléter ou corriger une règle existante, modifier son passage sans réorganiser le reste.
+
 ## 6. Principes et contraintes
 
 Lire les instructions du projet, la demande et ses cartes. Lire les README existants de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers ; appliquer leurs rôles, responsabilités et conventions techniques à leurs périmètres respectifs.
