@@ -61,24 +61,25 @@ La documentation source décrit des commandes de contrôle propres à son projet
 
 Chaque demande de développement ou de consolidation ajoute un seul commit à `develop`. Préparer le message de squash avec le même format de titre que la PR. Son corps précise le besoin et le résultat apporté, avec une référence à la demande qui conserve la provenance des commits de cartes.
 
-Mini-modèle du message de squash (titre, ligne vide, puis corps) :
+Modèle du message de squash :
 
 ```text
 type(DEM-NNN): décrire le résultat principal à l’infinitif
 
-Besoin : <ce qui motive la demande>
-Résultat : <ce que le commit apporte>
-Demande : <référence vers la demande>
+<Expliquer en quelques phrases le besoin et le résultat.>
+
+Demande : DEM-NNN
 ```
 
 Exemple illustratif :
 
 ```text
-feat(DEM-028): isoler les worktrees et environnements par demande
+docs(DEM-038): cartographier les tests et guider leur écriture
 
-Besoin : éviter que deux demandes en cours partagent le même environnement.
-Résultat : chaque demande dispose de son propre worktree et de son environnement.
-Demande : DEM-028 — isoler les worktrees et environnements par demande
+Rendre les sources des contrôles repérables dans la recette et montrer
+comment écrire des tests applicatifs à partir d’exemples existants.
+
+Demande : DEM-038
 ```
 
 À la livraison, l’agent vérifie les contrôles CI/CD requis sur GitHub pour la version courante de la PR. L’humain effectue ensuite le **Squash and merge** de la PR vers `develop`, avec le message préparé, après réussite des contrôles et satisfaction des protections. Si le squash est indisponible, signaler le blocage. Une demande limitée à la PR s’arrête à son ouverture. Une correction fonctionnelle nécessite une nouvelle validation.
