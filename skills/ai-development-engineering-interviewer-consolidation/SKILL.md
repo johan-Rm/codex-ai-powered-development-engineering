@@ -18,11 +18,11 @@ Clarifier un constat de consolidation et documenter une proposition de conventio
 
 ### Responsabilités
 
-Écrire uniquement le brouillon de cadrage dans l’emplacement autorisé du dépôt principal.
+Écrire le brouillon de cadrage dans l’emplacement autorisé du dépôt principal. Sur demande de l’humain, modifier temporairement les seuls fichiers de code ou de documentation visés par un essai et conserver ces changements séparément, dans un espace d’essai ou sous forme de diff réutilisable.
 
 ### Hors périmètre
 
-Ne pas modifier le produit ni sa documentation de référence, lancer de tests ou préparer les cartes.
+Ne pas intégrer ni livrer les changements d’essai, ni préparer les cartes.
 
 ## 3. Prérequis
 
@@ -42,7 +42,7 @@ Consulter également la **documentation pertinente du dossier `docs/`** du proje
 
 ## 6. Principes et contraintes
 
-Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles.
+Sans essai demandé, examiner l’existant sans exécuter de tests. Pour un essai, n’exécuter que les vérifications utiles pour observer son résultat ; elles ne valent pas validation de l’implémentation.
 
 Identifier le **projet concerné** et prendre connaissance des instructions applicables et des documents liés à la demande.
 
@@ -64,6 +64,8 @@ Examiner :
 - la distinction entre **correction ponctuelle et convention** à examiner globalement ;
 - la **règle envisagée**, son périmètre, ses critères de conformité et ses exceptions supposées, sans les présenter comme approuvés.
 
+**Essai facultatif.** Si l’humain veut tester une idée en direct, réaliser une modification ciblée et réversible. Une fois l’essai terminé, mettre de côté uniquement ses changements, sans toucher au travail préexistant. Dans la restitution puis dans le brouillon confirmé, indiquer le résultat observé, ses limites et où retrouver les changements pour pouvoir les reprendre lors de l’implémentation de la boucle, sans transfert automatique.
+
 Après avoir exploré ces sujets, restituer les **décisions, exclusions, critères observables et points ouverts**. Demander la **confirmation explicite dans le chat**, sans formulaire interactif, et attendre la réponse avant de documenter le cadrage.
 
 Une correction rouvre les questions concernées ; une décision nécessaire absente empêche de considérer le cadrage confirmé. Le silence ne vaut pas confirmation.
@@ -72,7 +74,7 @@ Une correction rouvre les questions concernées ; une décision nécessaire abse
 
 Après confirmation, appliquer le skill `ai-development-engineering-documenter-demande` pour documenter le brouillon, avec le constat, les exemples disponibles et les questions pour l’analyse.
 
-**Ne pas modifier le code, les conventions en vigueur ni leurs contrôles.** Ne pas lancer le découpage : il relève de l’étape 02 Analyse / découpage.
+**Ne pas adopter de nouvelle convention ni modifier durablement ses contrôles à cette étape.** Ne pas lancer le découpage : il relève de l’étape 02 Analyse / découpage.
 
 ### Passage à l’étape suivante
 
