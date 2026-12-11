@@ -16,6 +16,17 @@
 - Préserver le travail et les données existants.
 - Ne déléguer que sur demande explicite.
 
+## Optimisation des ressources
+
+- Limiter l’exploration au strict périmètre de la demande.
+- Consulter uniquement les sources nécessaires.
+- Privilégier les recherches et lectures ciblées.
+- Réutiliser le contexte existant sans relire les sources inchangées, sauf justification.
+- Éviter les appels d’outils redondants.
+- Limiter les résultats d’outils aux données utiles.
+- Ne pas répéter un contrôle réussi sans changement pertinent.
+- Terminer dès que les critères d’acceptation et les contrôles requis sont satisfaits.
+
 ## Validation
 
 - Effectuer les vérifications adaptées et signaler leurs limites.
