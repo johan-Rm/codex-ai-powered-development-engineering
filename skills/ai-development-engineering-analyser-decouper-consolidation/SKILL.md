@@ -24,6 +24,15 @@ Analyser une convention dans toute la base, confirmer les décisions nécessaire
 
 Ne pas implémenter ni modifier la documentation de référence, les conventions ou les contrôles.
 
+### Exploration
+
+- Constat et convention à analyser.
+- Ensemble des zones d’application de la convention.
+- Occurrences, écarts et exceptions.
+- Contrôles existants et limites de couverture.
+- Exclure les sources hors périmètre et les copies de worktrees.
+- Ne pas anticiper l’implémentation.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -34,21 +43,18 @@ Proposition de convention et périmètre à analyser ; aucun livrable de dévelo
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à l’analyse. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
-Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles. Identifier les contrôles à prévoir pour les étapes suivantes.
-
-Lire les instructions du projet, la demande ou carte fournie et les README applicables. Résoudre les chemins, couches, branches, commandes de tests et qualité depuis le projet ; annoncer les valeurs utilisées et les inconnues, sans imposer de valeurs personnelles.
-
-Avant une écriture, confirmer le worktree absolu, la branche autorisée et la disponibilité du worktree de la demande. Préserver les modifications préexistantes et les `.env`. Ne pas utiliser stash, reset --hard, force-push ou suppression de worktree pour résoudre une situation.
-
-Ne pas rebaser une branche occupée. Commit, push, PR et merge nécessitent l’autorisation prévue par le projet ; une invocation d’étape ne les autorise pas implicitement. Les autorisations explicites déjà données restent valables.
-
-**Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
+- Ne lancer aucun test ni contrôle à cette étape.
+- Identifier les contrôles nécessaires aux étapes suivantes.
+- Résoudre les chemins, couches, branches et commandes de validation depuis le projet ; signaler les inconnues.
+- Vérifier le chemin absolu et la disponibilité du worktree avant toute écriture.
+- Ne pas considérer l’invocation de l’étape comme une autorisation implicite de commit, push, PR ou merge.
+- Conserver les autorisations explicites déjà données.
 
 ## 7. Workflow
 

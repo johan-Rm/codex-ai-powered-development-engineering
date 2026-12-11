@@ -24,6 +24,14 @@ Vérifier avec l’humain une consolidation entièrement implémentée et commit
 
 Ne modifier ni code hors tests ni documentation du projet. Aucun push, PR ou merge.
 
+### Exploration
+
+- Demande, cartes et arbitrages confirmés.
+- Commits, différences et verdicts intermédiaires.
+- Occurrences, exceptions et écarts identifiés.
+- Contrôles, tests et livrables documentaires concernés.
+- Ne pas reproduire la cartographie initiale sans justification.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -34,17 +42,17 @@ Travaux d’implémentation terminés, cartes et commits disponibles identifiés
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à la vérification. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
-Lire les instructions du projet, la demande et ses cartes. Les instructions explicites de l’utilisateur priment. Vérifier worktrees, branches, index et changements présents avant toute écriture ; préserver travail étranger, `.env` et données.
-
-Aucun stash, reset --hard, force-push ou rebase de branche occupée. Ne pas déléguer ni enchaîner automatiquement une autre étape.
-
-Les commits de tâches sont déjà créés à l’implémentation ; ils ne constituent pas un verdict humain. L’invocation autorise les changements de tests reportés et, après validation explicite, leur commit distinct et les traces de verdict nécessaires.
+- Avant toute écriture, vérifier le worktree et la branche autorisés, puis examiner l’index et les changements présents pour préserver le travail existant.
+- Réutiliser les preuves disponibles lorsqu’elles restent applicables à la version vérifiée.
+- Les commits d’implémentation ne constituent pas un verdict final.
+- Modifier uniquement les tests reportés et les traces de verdict autorisées.
+- Attendre la validation humaine explicite avant tout commit de tests.
 
 ## 7. Workflow
 

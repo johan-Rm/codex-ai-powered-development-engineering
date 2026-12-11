@@ -24,6 +24,14 @@ Mettre à jour, si nécessaire, la documentation dans le périmètre de `documen
 
 Ne pas modifier le produit, contourner les protections, fusionner à la place de l’humain ou fermer les espaces de travail.
 
+### Exploration
+
+- Demande, cartes et verdicts humains.
+- Commits et diff cumulé de la demande.
+- Documentation impactée par les changements.
+- Branches, worktrees, PR et contrôles CI/CD concernés.
+- Ne pas reproduire les analyses et vérifications précédentes.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -34,23 +42,18 @@ Branche réunissant les commits attendus des tâches réalisées et leurs verdic
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à la livraison. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
-Lire les instructions du projet, la demande ou carte fournie et les README applicables. Résoudre les chemins, couches, branches et exigences depuis le projet ; annoncer les valeurs utilisées et les inconnues, sans imposer de valeurs personnelles.
-
-Avant une écriture, confirmer le worktree absolu, la branche autorisée et la disponibilité du worktree de la demande. Préserver les modifications préexistantes et les `.env`. Ne pas utiliser stash, reset --hard, force-push ou suppression de worktree pour résoudre une situation.
-
-Ne pas rebaser une branche occupée. L’invocation autorise les commits documentaires nécessaires, la vérification distante, le push sans forcer, l’ouverture de la PR vers `develop` et le suivi local après fusion.
-
-Préserver le worktree de la demande, les autres missions, les données et les fichiers locaux.
-
-Respecter une demande explicitement plus limitée, les protections distantes et les contrôles. Si le projet contredit ce périmètre, tenir compte des instructions explicites déjà accordées dans la session ; sinon signaler la contradiction sans contourner les règles.
-
-L’alignement durable d’AGENTS.md et des guides reste à traiter lorsqu’une mise à jour provisoire des seuls skills a été demandée explicitement. **Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
+- Appliquer les README et les règles d’intégration concernés.
+- Résoudre les chemins, couches, branches et exigences depuis le projet ; annoncer les valeurs utilisées et les inconnues.
+- Vérifier le chemin absolu, la branche autorisée et la disponibilité du worktree avant toute écriture.
+- L’invocation autorise les commits documentaires nécessaires, la vérification distante, le fetch, le push sans forcer, l’ouverture de la PR vers `develop` et le suivi local après fusion.
+- Respecter les restrictions explicites et les protections distantes.
+- Ne pas redemander les autorisations déjà accordées.
 
 ## 7. Workflow
 

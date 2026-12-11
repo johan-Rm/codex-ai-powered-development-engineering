@@ -24,6 +24,15 @@ Modifier uniquement les fichiers autorisés par les cartes dans le worktree de l
 
 Ne pas rédiger ni modifier la documentation du projet pendant l’implémentation ; sa rédaction reste en livraison. Les traces de suivi et les cartes déjà préparées ne sont pas de la documentation du projet. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
 
+### Exploration
+
+- Demande et cartes confiées.
+- Fichiers concernés et dépendances nécessaires.
+- README et conventions applicables aux dossiers concernés.
+- Usages existants exposés aux régressions.
+- Contrôles existants utiles aux changements.
+- Ne pas réexaminer l’ensemble de la demande à chaque tâche.
+
 ## 3. Prérequis
 
 Avant toute écriture, vérifier le chemin absolu, la branche, l’index et `git status --porcelain=v1 --untracked-files=all`, ainsi que les missions actives.
@@ -42,23 +51,18 @@ Si le worktree de la demande est occupé par une autre mission, préserver son t
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à l’implémentation. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
-**Ne jamais écrire ni modifier de code dans Codebase Integrity pendant l’implémentation d’une demande de développement.** Toute évolution de ce cadre relève d’une demande de consolidation.
-
-Lire les instructions du projet, la demande et ses cartes. Lire les README existants de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers ; appliquer leurs rôles, responsabilités et conventions techniques à leurs périmètres respectifs.
-
-Les instructions explicites de l’utilisateur priment. Résoudre les chemins, couches, branches et commandes depuis le projet ; annoncer le worktree absolu de la demande.
-
-Préserver les modifications étrangères, les données et les `.env`. Aucun stash, reset --hard, force-push ou rebase de branche occupée. **Ne pas déléguer sans autorisation.**
-
-L’invocation autorise un commit local distinct par tâche terminée, comprenant code, traces de suivi et preuves, sans validation humaine intermédiaire. Un commit technique ne vaut jamais validation humaine.
-
-Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
+- Ne jamais modifier Codebase Integrity.
+- Appliquer les README des dossiers concernés et de leurs parents.
+- Résoudre les chemins, couches, branches et commandes depuis le projet ; annoncer le worktree absolu.
+- Créer un commit local distinct par tâche terminée, comprenant les changements, traces et preuves, sans validation humaine intermédiaire.
+- Un commit technique ne vaut jamais validation humaine.
+- Aucun push, PR ou merge à cette étape.
 
 ## 7. Workflow
 

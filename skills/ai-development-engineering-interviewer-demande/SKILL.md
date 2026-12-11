@@ -24,6 +24,14 @@ Clarifier une demande de développement avec l’humain et documenter le besoin 
 
 Ne pas intégrer ni livrer les changements d’essai, ni préparer les cartes.
 
+### Exploration
+
+- Demande et décisions humaines existantes.
+- Documentation produit et métier concernée.
+- Parcours utilisateurs et comportements concernés.
+- Sources directement nécessaires à la compréhension du besoin.
+- Ne pas anticiper l’analyse technique ni le découpage.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -36,15 +44,13 @@ S’appuyer sur la demande et sur les éléments de contexte et de documentation
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires au cadrage. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
 Sans essai demandé, examiner l’existant sans exécuter de tests. Pour un essai, n’exécuter que les vérifications utiles pour observer son résultat ; elles ne valent pas validation de l’implémentation.
-
-Identifier le **projet concerné** et prendre connaissance des instructions applicables et des documents liés à la demande.
 
 S’appuyer sur les informations disponibles pour préparer l’interview. Signaler les **éléments manquants ou incertains** et les clarifier avec l’humain lorsqu’ils sont nécessaires.
 

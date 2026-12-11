@@ -24,6 +24,15 @@ Analyser une demande de développement, ses impacts et dépendances, puis prépa
 
 Ne pas implémenter ni modifier la documentation de référence, les conventions ou les contrôles.
 
+### Exploration
+
+- Demande cadrée et décisions humaines.
+- Sources concernées et dépendances nécessaires.
+- Architecture et conventions applicables.
+- Usages existants exposés aux régressions.
+- Contrôles nécessaires aux étapes suivantes.
+- Ne pas anticiper l’implémentation.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -34,23 +43,18 @@ Demande cadrée et décisions humaines identifiées.
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à l’analyse. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
-Ne lancer aucun test à cette étape. Examiner l’existant sans exécuter les contrôles. Identifier les contrôles à prévoir pour les étapes suivantes.
-
-Lire les instructions du projet, la demande ou carte fournie et les README applicables. Les instructions explicites de l’utilisateur priment sur les règles locales.
-
-Résoudre les chemins, couches, branches, commandes de tests et qualité depuis le projet ; annoncer les valeurs utilisées et les inconnues, sans imposer de valeurs personnelles. Avant une écriture, confirmer le worktree absolu, la branche autorisée et la disponibilité du worktree de la demande.
-
-Préserver les modifications préexistantes et les `.env`. Ne pas utiliser stash, reset --hard, force-push ou suppression de worktree pour résoudre une situation. Ne pas rebaser une branche occupée.
-
-Respecter les autorisations Git du projet : une invocation peut autoriser les commits locaux prévus par cette étape si le projet le définit explicitement. Push, PR et merge restent soumis à leurs autorisations propres. Conserver les autorisations explicites déjà données.
-
-**Ne pas déléguer sans autorisation.** **Ne pas enchaîner automatiquement une autre étape.**
+- Ne lancer aucun test ni contrôle à cette étape.
+- Identifier les contrôles nécessaires aux étapes suivantes.
+- Résoudre les chemins, couches, branches et commandes de validation depuis le projet ; signaler les inconnues.
+- Vérifier le chemin absolu et la disponibilité du worktree avant toute écriture.
+- Respecter les autorisations Git du projet et de l’étape.
+- Conserver les autorisations explicites déjà données.
 
 ## 7. Workflow
 

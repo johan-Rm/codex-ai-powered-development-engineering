@@ -24,6 +24,14 @@ Clarifier un constat de consolidation et documenter une proposition de conventio
 
 Ne pas intégrer ni livrer les changements d’essai, ni préparer les cartes.
 
+### Exploration
+
+- Constat et décisions humaines existantes.
+- Conventions techniques concernées.
+- Exemples représentatifs du constat.
+- Contrôles existants directement associés.
+- Ne pas réaliser de cartographie exhaustive des écarts.
+
 ## 3. Prérequis
 
 Identifier le projet, le périmètre et les instructions applicables avant d’intervenir.
@@ -36,15 +44,13 @@ S’appuyer sur le constat et sur les éléments de contexte et de documentation
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires au cadrage. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 ## 6. Principes et contraintes
 
 Sans essai demandé, examiner l’existant sans exécuter de tests. Pour un essai, n’exécuter que les vérifications utiles pour observer son résultat ; elles ne valent pas validation de l’implémentation.
-
-Identifier le **projet concerné** et prendre connaissance des instructions applicables et des documents liés à la demande.
 
 S’appuyer sur les informations disponibles pour préparer l’interview. Signaler les **éléments manquants ou incertains** et les clarifier avec l’humain lorsqu’ils sont nécessaires.
 

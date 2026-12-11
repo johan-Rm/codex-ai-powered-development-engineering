@@ -24,6 +24,14 @@ Modifier uniquement les fichiers autorisés par les cartes dans le worktree de l
 
 Reporter à la livraison les mises à jour documentaires qui accompagnent un changement technique sans constituer un livrable explicite de la carte. Les traces de suivi et les cartes déjà préparées ne sont pas de la documentation du projet. Aucun push, PR, fusion ou contribution directe sur intégration ou production.
 
+### Exploration
+
+- Demande, cartes confiées et arbitrages confirmés.
+- Fichiers et occurrences identifiés pendant l’analyse.
+- Conventions, exceptions et contrôles associés.
+- Dépendances nécessaires aux changements.
+- Ne pas reproduire la cartographie réalisée à l’analyse.
+
 ## 3. Prérequis
 
 Avant toute écriture, vérifier le chemin absolu, la branche, l’index et `git status --porcelain=v1 --untracked-files=all`, ainsi que les missions actives.
@@ -42,23 +50,21 @@ Si le worktree de la demande est occupé par une autre mission, préserver son t
 
 ## 5. Références
 
-Avant toute autre lecture liée à la mission, **lire impérativement les fichiers `AGENTS.md` applicables**, globaux et du projet, et respecter leurs consignes.
-
-Consulter également la **documentation pertinente du dossier `docs/`** du projet concerné.
+- Appliquer les instructions AGENTS.md déjà chargées.
+- Consulter uniquement les instructions manquantes applicables.
+- Consulter uniquement les références et sections documentaires nécessaires à l’implémentation. Utiliser les références de `.codex/config.toml` si elles y figurent ; sinon, se limiter aux README et aux sections pertinentes de `docs/`.
 
 Utiliser le [gabarit de README de conventions techniques](../references/template_readme_conventions.md) pour rédiger un nouveau document ou réorganiser ses rubriques. Dans un README existant, ajouter chaque nouvelle convention sous un titre H3 (`###`) dans « Conventions techniques ». Pour compléter ou corriger une règle existante, modifier son passage sans réorganiser le reste.
 
 ## 6. Principes et contraintes
 
-Lire les instructions du projet, la demande et ses cartes. Lire les README existants de la racine jusqu’aux dossiers concernés, sans parcourir les autres dossiers ; appliquer leurs rôles, responsabilités et conventions techniques à leurs périmètres respectifs.
-
-Les instructions explicites de l’utilisateur priment. Résoudre les chemins, couches, branches et commandes depuis le projet ; annoncer le worktree absolu de la demande.
-
-Préserver les modifications étrangères, les données et les `.env`. Aucun stash, reset --hard, force-push ou rebase de branche occupée. **Ne pas déléguer sans autorisation.**
-
-L’invocation autorise un commit local distinct par tâche terminée, comprenant les changements autorisés par la carte, les traces de suivi et les preuves, ainsi que les tests de `codebase-integrity/` dont l’écriture est l’objet de la carte, après validation humaine explicite du changement correspondant. Un commit technique ne vaut jamais validation humaine.
-
-Ne pas pousser, ouvrir de PR, fusionner ni contribuer sur intégration ou production. Ne pas enchaîner automatiquement l’étape suivante.
+- Appliquer les README des dossiers concernés et de leurs parents.
+- Résoudre les chemins, couches, branches et commandes depuis
+  le projet ; annoncer le worktree absolu.
+- Créer un commit local distinct par tâche terminée, comprenant les changements autorisés, traces, preuves et éventuels tests prévus par la carte.
+- Attendre la validation humaine explicite du changement avant chaque commit et avant de poursuivre.
+- Un commit technique ne vaut jamais validation humaine.
+- Aucun push, PR ou merge à cette étape.
 
 ## 7. Workflow
 
